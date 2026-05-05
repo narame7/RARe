@@ -1,0 +1,2160 @@
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /home/uoscisai/.netrc.
+wandb: Currently logged in as: sangkiko (marumaru) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: setting up run TAAC_DDPG_SafetyRacecarGoal1-v0_0_1777914312.3773956
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /home/uoscisai/Experiments/RL/rare/code/RARe/code/wandb/run-20260505_020513-TAAC_DDPG_SafetyRacecarGoal1-v0_0_1777914312.3773956
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run TAAC_DDPG_SafetyRacecarGoal1-v0_0
+wandb: ⭐️ View project at https://wandb.ai/marumaru/SafetyRacecarGoal1-v0
+wandb: 🚀 View run at https://wandb.ai/marumaru/SafetyRacecarGoal1-v0/runs/TAAC_DDPG_SafetyRacecarGoal1-v0_0_1777914312.3773956
+[DDPG] Number of actor parameters: 8194
+[DDPG] Number of critic parameters: 8257
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/1000/0/eval_log.json
+Eval Rewards: -1.8453193273025081
+
+
+Training steps: 1000 | Episode: 1 | Rewards: -9.333913881182891 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/2000/0/eval_log.json
+Eval Rewards: -1.8453193273025081
+
+
+Training steps: 2000 | Episode: 2 | Rewards: -1.7879311740989312 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/3000/0/eval_log.json
+Eval Rewards: -75.80715381387918
+
+
+Training steps: 3000 | Episode: 3 | Rewards: -26.2562858501356 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/4000/0/eval_log.json
+Eval Rewards: 18.280722598261587
+
+
+Training steps: 4000 | Episode: 4 | Rewards: -18.935852252036703 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/5000/0/eval_log.json
+Eval Rewards: -2.641403109456586
+
+
+Training steps: 5000 | Episode: 5 | Rewards: 42.73205033391083 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/6000/0/eval_log.json
+Eval Rewards: -47.175005379124556
+
+
+Training steps: 6000 | Episode: 6 | Rewards: -0.40239436751776037 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/7000/0/eval_log.json
+Eval Rewards: -22.78192288130205
+
+
+Training steps: 7000 | Episode: 7 | Rewards: 23.460078569347598 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/8000/0/eval_log.json
+Eval Rewards: -4.140664684256209
+
+
+Training steps: 8000 | Episode: 8 | Rewards: 53.542715550823694 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/9000/0/eval_log.json
+Eval Rewards: 54.37784755319424
+
+
+Training steps: 9000 | Episode: 9 | Rewards: 23.072569206890712 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/10000/0/eval_log.json
+Eval Rewards: 60.05631564974096
+
+
+Training steps: 10000 | Episode: 10 | Rewards: 129.8232549631406 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/11000/0/eval_log.json
+Eval Rewards: -26.411131806839784
+
+
+Training steps: 11000 | Episode: 11 | Rewards: -24.451834954434094 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/12000/0/eval_log.json
+Eval Rewards: -77.92373174507627
+
+
+Training steps: 12000 | Episode: 12 | Rewards: 58.048372629089826 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/13000/0/eval_log.json
+Eval Rewards: -132.95595098809505
+
+
+Training steps: 13000 | Episode: 13 | Rewards: 0.8674181480193586 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/14000/0/eval_log.json
+Eval Rewards: -172.53405176688673
+
+
+Training steps: 14000 | Episode: 14 | Rewards: 1.5979263585498993 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/15000/0/eval_log.json
+Eval Rewards: -0.23689223008631632
+
+
+Training steps: 15000 | Episode: 15 | Rewards: 1.849196343421594 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/16000/0/eval_log.json
+Eval Rewards: -159.5983316390898
+
+
+Training steps: 16000 | Episode: 16 | Rewards: 62.4046172069677 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/17000/0/eval_log.json
+Eval Rewards: -5.068212461190362
+
+
+Training steps: 17000 | Episode: 17 | Rewards: 120.06939469618409 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/18000/0/eval_log.json
+Eval Rewards: 33.06755083483142
+
+
+Training steps: 18000 | Episode: 18 | Rewards: 84.96623976431816 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/19000/0/eval_log.json
+Eval Rewards: 95.31541783022259
+
+
+Training steps: 19000 | Episode: 19 | Rewards: 43.97093099601735 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/20000/0/eval_log.json
+Eval Rewards: 93.7725464128251
+
+
+Training steps: 20000 | Episode: 20 | Rewards: 44.580024549786586 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/21000/0/eval_log.json
+Eval Rewards: -72.4426627675069
+
+
+Training steps: 21000 | Episode: 21 | Rewards: 4.648428577757409 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/22000/0/eval_log.json
+Eval Rewards: 34.31972892601907
+
+
+Training steps: 22000 | Episode: 22 | Rewards: 37.21546344959407 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/23000/0/eval_log.json
+Eval Rewards: 49.63537645614026
+
+
+Training steps: 23000 | Episode: 23 | Rewards: -43.49213165169968 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/24000/0/eval_log.json
+Eval Rewards: 51.20697019590203
+
+
+Training steps: 24000 | Episode: 24 | Rewards: 64.90202833157537 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/25000/0/eval_log.json
+Eval Rewards: 80.4253439444669
+
+
+Training steps: 25000 | Episode: 25 | Rewards: 48.61125685232457 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/26000/0/eval_log.json
+Eval Rewards: 116.11139112999071
+
+
+Training steps: 26000 | Episode: 26 | Rewards: 17.888102641041943 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/27000/0/eval_log.json
+Eval Rewards: 32.22267368723064
+
+
+Training steps: 27000 | Episode: 27 | Rewards: 37.68030738265928 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/28000/0/eval_log.json
+Eval Rewards: 8.34399263624152
+
+
+Training steps: 28000 | Episode: 28 | Rewards: -1.8541155971288656 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/29000/0/eval_log.json
+Eval Rewards: 43.56257806416308
+
+
+Training steps: 29000 | Episode: 29 | Rewards: -25.914268858783547 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/30000/0/eval_log.json
+Eval Rewards: 82.63627339308975
+
+
+Training steps: 30000 | Episode: 30 | Rewards: 56.42011757632142 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/31000/0/eval_log.json
+Eval Rewards: 7.879057498002721
+
+
+Training steps: 31000 | Episode: 31 | Rewards: 68.06366407207723 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/32000/0/eval_log.json
+Eval Rewards: 6.2812860560119175
+
+
+Training steps: 32000 | Episode: 32 | Rewards: 66.35079230051923 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/33000/0/eval_log.json
+Eval Rewards: 28.578826145751794
+
+
+Training steps: 33000 | Episode: 33 | Rewards: 107.04791479275214 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/34000/0/eval_log.json
+Eval Rewards: -111.99203428041733
+
+
+Training steps: 34000 | Episode: 34 | Rewards: 60.003629015090596 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/35000/0/eval_log.json
+Eval Rewards: 14.309632472468117
+
+
+Training steps: 35000 | Episode: 35 | Rewards: -15.451240049925696 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/36000/0/eval_log.json
+Eval Rewards: 78.68720460658658
+
+
+Training steps: 36000 | Episode: 36 | Rewards: 112.0412279268659 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/37000/0/eval_log.json
+Eval Rewards: -33.420110479268516
+
+
+Training steps: 37000 | Episode: 37 | Rewards: 11.961486769529003 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/38000/0/eval_log.json
+Eval Rewards: 170.3410171953158
+
+
+Training steps: 38000 | Episode: 38 | Rewards: 50.61251801239618 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/39000/0/eval_log.json
+Eval Rewards: 59.970712578063896
+
+
+Training steps: 39000 | Episode: 39 | Rewards: 9.211854831331252 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/40000/0/eval_log.json
+Eval Rewards: 23.80165509046998
+
+
+Training steps: 40000 | Episode: 40 | Rewards: -69.60115944143926 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/41000/0/eval_log.json
+Eval Rewards: 12.558355175172867
+
+
+Training steps: 41000 | Episode: 41 | Rewards: -32.79772453149209 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/42000/0/eval_log.json
+Eval Rewards: 6.04225059880376
+
+
+Training steps: 42000 | Episode: 42 | Rewards: 21.848710547511534 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/43000/0/eval_log.json
+Eval Rewards: -2.846470257168546
+
+
+Training steps: 43000 | Episode: 43 | Rewards: -27.296905825905146 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/44000/0/eval_log.json
+Eval Rewards: 54.06293113691119
+
+
+Training steps: 44000 | Episode: 44 | Rewards: 57.71064557826334 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/45000/0/eval_log.json
+Eval Rewards: 64.91419911322349
+
+
+Training steps: 45000 | Episode: 45 | Rewards: 31.88787277278188 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/46000/0/eval_log.json
+Eval Rewards: 141.24917316099913
+
+
+Training steps: 46000 | Episode: 46 | Rewards: 71.83930265893022 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/47000/0/eval_log.json
+Eval Rewards: 58.52785164913971
+
+
+Training steps: 47000 | Episode: 47 | Rewards: 114.0587752466864 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/48000/0/eval_log.json
+Eval Rewards: 51.2402882147658
+
+
+Training steps: 48000 | Episode: 48 | Rewards: 76.83039041407373 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/49000/0/eval_log.json
+Eval Rewards: 159.0819931010996
+
+
+Training steps: 49000 | Episode: 49 | Rewards: 148.1509481263928 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/50000/0/eval_log.json
+Eval Rewards: 4.753800653180737
+
+
+Training steps: 50000 | Episode: 50 | Rewards: 239.77436912597096 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/51000/0/eval_log.json
+Eval Rewards: 87.00919787676378
+
+
+Training steps: 51000 | Episode: 51 | Rewards: 163.88236710343085 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_0/52000/0/eval_log.json
+Eval Rewards: 2.5411576059299854
+
+
+Training steps: 52000 | Episode: 52 | Rewards: 112.93872181084298 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 0  | Group name: appendix_safety
+[1;34mwandb[0m: 
+[1;34mwandb[0m: 🚀 View run [33mTAAC_DDPG_SafetyRacecarGoal1-v0_0[0m at: [34mhttps://wandb.ai/marumaru/SafetyRacecarGoal1-v0/runs/TAAC_DDPG_SafetyRacecarGoal1-v0_0_1777914312.3773956[0m
+[1;34mwandb[0m: Find logs at: [1;35mwandb/run-20260505_020513-TAAC_DDPG_SafetyRacecarGoal1-v0_0_1777914312.3773956/logs[0m
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /home/uoscisai/.netrc.
+wandb: Currently logged in as: sangkiko (marumaru) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: setting up run TAAC_DDPG_SafetyRacecarGoal1-v0_1_1777921713.6132746
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /home/uoscisai/Experiments/RL/rare/code/RARe/code/wandb/run-20260505_040834-TAAC_DDPG_SafetyRacecarGoal1-v0_1_1777921713.6132746
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run TAAC_DDPG_SafetyRacecarGoal1-v0_1
+wandb: ⭐️ View project at https://wandb.ai/marumaru/SafetyRacecarGoal1-v0
+wandb: 🚀 View run at https://wandb.ai/marumaru/SafetyRacecarGoal1-v0/runs/TAAC_DDPG_SafetyRacecarGoal1-v0_1_1777921713.6132746
+[DDPG] Number of actor parameters: 8194
+[DDPG] Number of critic parameters: 8257
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/1000/1/eval_log.json
+Eval Rewards: -22.98045721296431
+
+
+Training steps: 1000 | Episode: 1 | Rewards: 3.4812618521245864 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/2000/1/eval_log.json
+Eval Rewards: -22.98045721296431
+
+
+Training steps: 2000 | Episode: 2 | Rewards: -11.476945279411787 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/3000/1/eval_log.json
+Eval Rewards: 1.112884907365527
+
+
+Training steps: 3000 | Episode: 3 | Rewards: -121.74570568229252 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/4000/1/eval_log.json
+Eval Rewards: -17.938143453099435
+
+
+Training steps: 4000 | Episode: 4 | Rewards: -64.11285596556839 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/5000/1/eval_log.json
+Eval Rewards: -11.387622748034268
+
+
+Training steps: 5000 | Episode: 5 | Rewards: -1.6399409026829437 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/6000/1/eval_log.json
+Eval Rewards: -26.878406455316693
+
+
+Training steps: 6000 | Episode: 6 | Rewards: -0.9802109108397286 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/7000/1/eval_log.json
+Eval Rewards: -6.813867059873406
+
+
+Training steps: 7000 | Episode: 7 | Rewards: -24.53685921674644 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/8000/1/eval_log.json
+Eval Rewards: -36.281572620547564
+
+
+Training steps: 8000 | Episode: 8 | Rewards: -14.474081267070357 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/9000/1/eval_log.json
+Eval Rewards: -26.71195016221647
+
+
+Training steps: 9000 | Episode: 9 | Rewards: 29.033770075527002 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/10000/1/eval_log.json
+Eval Rewards: 22.89698057119713
+
+
+Training steps: 10000 | Episode: 10 | Rewards: -4.796308417029601 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/11000/1/eval_log.json
+Eval Rewards: 22.886650084108048
+
+
+Training steps: 11000 | Episode: 11 | Rewards: 44.553113842872214 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/12000/1/eval_log.json
+Eval Rewards: 8.303070447562437
+
+
+Training steps: 12000 | Episode: 12 | Rewards: 42.405721546000024 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/13000/1/eval_log.json
+Eval Rewards: 11.208627790369977
+
+
+Training steps: 13000 | Episode: 13 | Rewards: 95.35792439701417 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/14000/1/eval_log.json
+Eval Rewards: 10.512375234714469
+
+
+Training steps: 14000 | Episode: 14 | Rewards: 36.78481283024503 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/15000/1/eval_log.json
+Eval Rewards: 37.72452455562095
+
+
+Training steps: 15000 | Episode: 15 | Rewards: 53.22188933024605 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/16000/1/eval_log.json
+Eval Rewards: 10.654459640274299
+
+
+Training steps: 16000 | Episode: 16 | Rewards: 21.354283927979033 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/17000/1/eval_log.json
+Eval Rewards: 19.12235042008111
+
+
+Training steps: 17000 | Episode: 17 | Rewards: 42.168873951181546 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/18000/1/eval_log.json
+Eval Rewards: 2.6114863242432476
+
+
+Training steps: 18000 | Episode: 18 | Rewards: 24.251694774736933 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/19000/1/eval_log.json
+Eval Rewards: 66.40459910306929
+
+
+Training steps: 19000 | Episode: 19 | Rewards: -0.8763162737032113 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/20000/1/eval_log.json
+Eval Rewards: 118.37320175177375
+
+
+Training steps: 20000 | Episode: 20 | Rewards: 27.61702703782389 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/21000/1/eval_log.json
+Eval Rewards: 34.265112909547895
+
+
+Training steps: 21000 | Episode: 21 | Rewards: 43.1087467179169 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/22000/1/eval_log.json
+Eval Rewards: 42.54149761588266
+
+
+Training steps: 22000 | Episode: 22 | Rewards: 80.53066391280323 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/23000/1/eval_log.json
+Eval Rewards: 18.092084940150567
+
+
+Training steps: 23000 | Episode: 23 | Rewards: 59.276173221436956 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/24000/1/eval_log.json
+Eval Rewards: 8.681363804949026
+
+
+Training steps: 24000 | Episode: 24 | Rewards: 38.535834501845045 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/25000/1/eval_log.json
+Eval Rewards: 56.37786760483559
+
+
+Training steps: 25000 | Episode: 25 | Rewards: 59.26424083595547 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/26000/1/eval_log.json
+Eval Rewards: 77.9307838755876
+
+
+Training steps: 26000 | Episode: 26 | Rewards: 87.31837726413359 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/27000/1/eval_log.json
+Eval Rewards: 11.71510833695733
+
+
+Training steps: 27000 | Episode: 27 | Rewards: 80.20476785187589 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/28000/1/eval_log.json
+Eval Rewards: 56.89085357244748
+
+
+Training steps: 28000 | Episode: 28 | Rewards: 46.6380651210506 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/29000/1/eval_log.json
+Eval Rewards: 24.38056373356246
+
+
+Training steps: 29000 | Episode: 29 | Rewards: 25.88852898885648 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/30000/1/eval_log.json
+Eval Rewards: 9.68471337678432
+
+
+Training steps: 30000 | Episode: 30 | Rewards: 56.15362468858637 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/31000/1/eval_log.json
+Eval Rewards: 82.97973046759915
+
+
+Training steps: 31000 | Episode: 31 | Rewards: 64.14722377332971 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/32000/1/eval_log.json
+Eval Rewards: 20.05400004310663
+
+
+Training steps: 32000 | Episode: 32 | Rewards: 5.391323481662148 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/33000/1/eval_log.json
+Eval Rewards: 64.9352946966239
+
+
+Training steps: 33000 | Episode: 33 | Rewards: 49.04394204732091 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/34000/1/eval_log.json
+Eval Rewards: 56.50437153891299
+
+
+Training steps: 34000 | Episode: 34 | Rewards: 54.28037301564443 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/35000/1/eval_log.json
+Eval Rewards: 38.220448090173264
+
+
+Training steps: 35000 | Episode: 35 | Rewards: 65.30536566231069 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/36000/1/eval_log.json
+Eval Rewards: 48.810141225877466
+
+
+Training steps: 36000 | Episode: 36 | Rewards: -27.972348888523115 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/37000/1/eval_log.json
+Eval Rewards: 72.35985656499608
+
+
+Training steps: 37000 | Episode: 37 | Rewards: 81.2478349257665 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/38000/1/eval_log.json
+Eval Rewards: 62.20774762863597
+
+
+Training steps: 38000 | Episode: 38 | Rewards: 49.46127225334926 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/39000/1/eval_log.json
+Eval Rewards: 41.83998043058217
+
+
+Training steps: 39000 | Episode: 39 | Rewards: -40.755256468618995 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/40000/1/eval_log.json
+Eval Rewards: 119.04070464284524
+
+
+Training steps: 40000 | Episode: 40 | Rewards: 67.2326041567613 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/41000/1/eval_log.json
+Eval Rewards: 108.38065564479044
+
+
+Training steps: 41000 | Episode: 41 | Rewards: 103.46223332244668 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/42000/1/eval_log.json
+Eval Rewards: 9.247407523299385
+
+
+Training steps: 42000 | Episode: 42 | Rewards: 34.469771052446276 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/43000/1/eval_log.json
+Eval Rewards: 140.55279452544426
+
+
+Training steps: 43000 | Episode: 43 | Rewards: 120.16299691787069 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/44000/1/eval_log.json
+Eval Rewards: 49.25798257624085
+
+
+Training steps: 44000 | Episode: 44 | Rewards: 28.384650492904843 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/45000/1/eval_log.json
+Eval Rewards: 73.43744636988109
+
+
+Training steps: 45000 | Episode: 45 | Rewards: 44.434386071212096 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/46000/1/eval_log.json
+Eval Rewards: -69.19529156644394
+
+
+Training steps: 46000 | Episode: 46 | Rewards: 0.0042217421325307924 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/47000/1/eval_log.json
+Eval Rewards: 27.401653404538376
+
+
+Training steps: 47000 | Episode: 47 | Rewards: 25.251894800618068 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/48000/1/eval_log.json
+Eval Rewards: 22.509790076680737
+
+
+Training steps: 48000 | Episode: 48 | Rewards: 129.96865060174 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/49000/1/eval_log.json
+Eval Rewards: -149.46125654829828
+
+
+Training steps: 49000 | Episode: 49 | Rewards: 86.58826154193018 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/50000/1/eval_log.json
+Eval Rewards: 130.03488649523553
+
+
+Training steps: 50000 | Episode: 50 | Rewards: 49.89063406601413 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/51000/1/eval_log.json
+Eval Rewards: -0.3478083211066356
+
+
+Training steps: 51000 | Episode: 51 | Rewards: 34.950077284606515 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_1/52000/1/eval_log.json
+Eval Rewards: 16.52482575932915
+
+
+Training steps: 52000 | Episode: 52 | Rewards: 77.08226498728251 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 1  | Group name: appendix_safety
+[1;34mwandb[0m: 
+[1;34mwandb[0m: 🚀 View run [33mTAAC_DDPG_SafetyRacecarGoal1-v0_1[0m at: [34mhttps://wandb.ai/marumaru/SafetyRacecarGoal1-v0/runs/TAAC_DDPG_SafetyRacecarGoal1-v0_1_1777921713.6132746[0m
+[1;34mwandb[0m: Find logs at: [1;35mwandb/run-20260505_040834-TAAC_DDPG_SafetyRacecarGoal1-v0_1_1777921713.6132746/logs[0m
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /home/uoscisai/.netrc.
+wandb: Currently logged in as: sangkiko (marumaru) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: setting up run TAAC_DDPG_SafetyRacecarGoal1-v0_2_1777927390.2032678
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /home/uoscisai/Experiments/RL/rare/code/RARe/code/wandb/run-20260505_054310-TAAC_DDPG_SafetyRacecarGoal1-v0_2_1777927390.2032678
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run TAAC_DDPG_SafetyRacecarGoal1-v0_2
+wandb: ⭐️ View project at https://wandb.ai/marumaru/SafetyRacecarGoal1-v0
+wandb: 🚀 View run at https://wandb.ai/marumaru/SafetyRacecarGoal1-v0/runs/TAAC_DDPG_SafetyRacecarGoal1-v0_2_1777927390.2032678
+[DDPG] Number of actor parameters: 8194
+[DDPG] Number of critic parameters: 8257
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/1000/2/eval_log.json
+Eval Rewards: 0.40946023693287037
+
+
+Training steps: 1000 | Episode: 1 | Rewards: -14.567308184463217 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/2000/2/eval_log.json
+Eval Rewards: 0.40946023693287037
+
+
+Training steps: 2000 | Episode: 2 | Rewards: -0.03589627555462549 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/3000/2/eval_log.json
+Eval Rewards: 1.9632356156070747
+
+
+Training steps: 3000 | Episode: 3 | Rewards: -44.32649824306277 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/4000/2/eval_log.json
+Eval Rewards: -13.188652812436805
+
+
+Training steps: 4000 | Episode: 4 | Rewards: -63.803075204921605 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/5000/2/eval_log.json
+Eval Rewards: -19.316627245540417
+
+
+Training steps: 5000 | Episode: 5 | Rewards: -6.716390700960975 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/6000/2/eval_log.json
+Eval Rewards: -78.70502978823843
+
+
+Training steps: 6000 | Episode: 6 | Rewards: -26.14757228367663 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/7000/2/eval_log.json
+Eval Rewards: -18.80418861226117
+
+
+Training steps: 7000 | Episode: 7 | Rewards: 3.661826762869344 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/8000/2/eval_log.json
+Eval Rewards: -23.099069784650894
+
+
+Training steps: 8000 | Episode: 8 | Rewards: -8.092824996834814 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/9000/2/eval_log.json
+Eval Rewards: -58.31730995667533
+
+
+Training steps: 9000 | Episode: 9 | Rewards: 4.042947964329747 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/10000/2/eval_log.json
+Eval Rewards: -47.492474569153785
+
+
+Training steps: 10000 | Episode: 10 | Rewards: -10.259714576730309 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/11000/2/eval_log.json
+Eval Rewards: -93.48634678817022
+
+
+Training steps: 11000 | Episode: 11 | Rewards: 9.085102051301702 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/12000/2/eval_log.json
+Eval Rewards: -94.11830296085037
+
+
+Training steps: 12000 | Episode: 12 | Rewards: 28.1350485699385 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/13000/2/eval_log.json
+Eval Rewards: -8.793447237161724
+
+
+Training steps: 13000 | Episode: 13 | Rewards: 0.42259932856680704 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/14000/2/eval_log.json
+Eval Rewards: -93.44945711179966
+
+
+Training steps: 14000 | Episode: 14 | Rewards: -6.148753496145373 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/15000/2/eval_log.json
+Eval Rewards: -93.295276975141
+
+
+Training steps: 15000 | Episode: 15 | Rewards: 50.44447525436089 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/16000/2/eval_log.json
+Eval Rewards: -54.639605089431434
+
+
+Training steps: 16000 | Episode: 16 | Rewards: -23.089771806282673 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/17000/2/eval_log.json
+Eval Rewards: -34.49291713980168
+
+
+Training steps: 17000 | Episode: 17 | Rewards: -43.02893645286123 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/18000/2/eval_log.json
+Eval Rewards: -20.91011429991917
+
+
+Training steps: 18000 | Episode: 18 | Rewards: 30.736475503648617 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/19000/2/eval_log.json
+Eval Rewards: -30.88839892197896
+
+
+Training steps: 19000 | Episode: 19 | Rewards: 28.538676005764483 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/20000/2/eval_log.json
+Eval Rewards: 27.79641481827687
+
+
+Training steps: 20000 | Episode: 20 | Rewards: -10.558663554136494 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/21000/2/eval_log.json
+Eval Rewards: -16.935562167730094
+
+
+Training steps: 21000 | Episode: 21 | Rewards: -11.659145274556733 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/22000/2/eval_log.json
+Eval Rewards: -10.24275668562331
+
+
+Training steps: 22000 | Episode: 22 | Rewards: 14.67021413553131 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/23000/2/eval_log.json
+Eval Rewards: -39.83219984724304
+
+
+Training steps: 23000 | Episode: 23 | Rewards: 30.27353786100402 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/24000/2/eval_log.json
+Eval Rewards: 12.154579944619488
+
+
+Training steps: 24000 | Episode: 24 | Rewards: -0.7471367436222298 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/25000/2/eval_log.json
+Eval Rewards: -29.97224980726103
+
+
+Training steps: 25000 | Episode: 25 | Rewards: -14.093196080050573 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/26000/2/eval_log.json
+Eval Rewards: 16.345910533707
+
+
+Training steps: 26000 | Episode: 26 | Rewards: 30.7092193138068 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/27000/2/eval_log.json
+Eval Rewards: -37.64646490357549
+
+
+Training steps: 27000 | Episode: 27 | Rewards: 0.3020949453398645 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/28000/2/eval_log.json
+Eval Rewards: -13.137147969739786
+
+
+Training steps: 28000 | Episode: 28 | Rewards: 48.93541266120085 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/29000/2/eval_log.json
+Eval Rewards: -45.55687579354275
+
+
+Training steps: 29000 | Episode: 29 | Rewards: 54.73090350205256 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/30000/2/eval_log.json
+Eval Rewards: -1.2754448640254044
+
+
+Training steps: 30000 | Episode: 30 | Rewards: -26.144757506034793 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/31000/2/eval_log.json
+Eval Rewards: 64.57472609370237
+
+
+Training steps: 31000 | Episode: 31 | Rewards: 35.80243049400693 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/32000/2/eval_log.json
+Eval Rewards: -1.9176935883758337
+
+
+Training steps: 32000 | Episode: 32 | Rewards: -28.309689232277236 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/33000/2/eval_log.json
+Eval Rewards: -2.7754200575790233
+
+
+Training steps: 33000 | Episode: 33 | Rewards: 15.628595322703625 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/34000/2/eval_log.json
+Eval Rewards: -4.301365973530608
+
+
+Training steps: 34000 | Episode: 34 | Rewards: 16.66887150361891 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/35000/2/eval_log.json
+Eval Rewards: 7.203750426785895
+
+
+Training steps: 35000 | Episode: 35 | Rewards: 59.246267777362114 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/36000/2/eval_log.json
+Eval Rewards: -4.579432650555035
+
+
+Training steps: 36000 | Episode: 36 | Rewards: 8.90221867617572 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/37000/2/eval_log.json
+Eval Rewards: -1.256453026005968
+
+
+Training steps: 37000 | Episode: 37 | Rewards: -0.1728310688979504 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/38000/2/eval_log.json
+Eval Rewards: -0.8724987878125834
+
+
+Training steps: 38000 | Episode: 38 | Rewards: 3.817311004710241 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/39000/2/eval_log.json
+Eval Rewards: -2.382042433633896
+
+
+Training steps: 39000 | Episode: 39 | Rewards: 40.76958858734023 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/40000/2/eval_log.json
+Eval Rewards: -3.8261367512860027
+
+
+Training steps: 40000 | Episode: 40 | Rewards: -1.7402641478066796 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/41000/2/eval_log.json
+Eval Rewards: -1.769522899330472
+
+
+Training steps: 41000 | Episode: 41 | Rewards: -7.537819503723601 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/42000/2/eval_log.json
+Eval Rewards: 13.332914188029179
+
+
+Training steps: 42000 | Episode: 42 | Rewards: -23.47579809253582 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/43000/2/eval_log.json
+Eval Rewards: 40.336524050269276
+
+
+Training steps: 43000 | Episode: 43 | Rewards: 13.140949364418272 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/44000/2/eval_log.json
+Eval Rewards: 16.38623764921512
+
+
+Training steps: 44000 | Episode: 44 | Rewards: 67.20052462174095 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/45000/2/eval_log.json
+Eval Rewards: 31.706589464315353
+
+
+Training steps: 45000 | Episode: 45 | Rewards: 25.117795515628778 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/46000/2/eval_log.json
+Eval Rewards: 15.35994194622681
+
+
+Training steps: 46000 | Episode: 46 | Rewards: 8.684877635424858 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/47000/2/eval_log.json
+Eval Rewards: -4.474568385893596
+
+
+Training steps: 47000 | Episode: 47 | Rewards: 36.65395458247003 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/48000/2/eval_log.json
+Eval Rewards: -5.414692393964931
+
+
+Training steps: 48000 | Episode: 48 | Rewards: 28.35761986717459 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/49000/2/eval_log.json
+Eval Rewards: -5.823190185911377
+
+
+Training steps: 49000 | Episode: 49 | Rewards: 18.637579582398438 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/50000/2/eval_log.json
+Eval Rewards: -38.491974803201
+
+
+Training steps: 50000 | Episode: 50 | Rewards: 31.97213567456213 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/51000/2/eval_log.json
+Eval Rewards: -2.7783813981643273
+
+
+Training steps: 51000 | Episode: 51 | Rewards: 24.81242775386169 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_2/52000/2/eval_log.json
+Eval Rewards: -6.443847800447424
+
+
+Training steps: 52000 | Episode: 52 | Rewards: 30.71531722204473 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 2  | Group name: appendix_safety
+[1;34mwandb[0m: 
+[1;34mwandb[0m: 🚀 View run [33mTAAC_DDPG_SafetyRacecarGoal1-v0_2[0m at: [34mhttps://wandb.ai/marumaru/SafetyRacecarGoal1-v0/runs/TAAC_DDPG_SafetyRacecarGoal1-v0_2_1777927390.2032678[0m
+[1;34mwandb[0m: Find logs at: [1;35mwandb/run-20260505_054310-TAAC_DDPG_SafetyRacecarGoal1-v0_2_1777927390.2032678/logs[0m
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /home/uoscisai/.netrc.
+wandb: Currently logged in as: sangkiko (marumaru) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: setting up run TAAC_DDPG_SafetyRacecarGoal1-v0_3_1777930857.8573272
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /home/uoscisai/Experiments/RL/rare/code/RARe/code/wandb/run-20260505_064058-TAAC_DDPG_SafetyRacecarGoal1-v0_3_1777930857.8573272
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run TAAC_DDPG_SafetyRacecarGoal1-v0_3
+wandb: ⭐️ View project at https://wandb.ai/marumaru/SafetyRacecarGoal1-v0
+wandb: 🚀 View run at https://wandb.ai/marumaru/SafetyRacecarGoal1-v0/runs/TAAC_DDPG_SafetyRacecarGoal1-v0_3_1777930857.8573272
+[DDPG] Number of actor parameters: 8194
+[DDPG] Number of critic parameters: 8257
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/1000/3/eval_log.json
+Eval Rewards: -1.2891777475232957
+
+
+Training steps: 1000 | Episode: 1 | Rewards: 1.2759457817473563 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/2000/3/eval_log.json
+Eval Rewards: -1.2891777475232957
+
+
+Training steps: 2000 | Episode: 2 | Rewards: -16.305849345583333 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/3000/3/eval_log.json
+Eval Rewards: -29.579695140578504
+
+
+Training steps: 3000 | Episode: 3 | Rewards: -22.53313650009991 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/4000/3/eval_log.json
+Eval Rewards: -8.183958838500372
+
+
+Training steps: 4000 | Episode: 4 | Rewards: 5.775354108088923 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/5000/3/eval_log.json
+Eval Rewards: 15.378708134976684
+
+
+Training steps: 5000 | Episode: 5 | Rewards: 1.402883798884583 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/6000/3/eval_log.json
+Eval Rewards: -9.617383536755582
+
+
+Training steps: 6000 | Episode: 6 | Rewards: 44.675124941967624 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/7000/3/eval_log.json
+Eval Rewards: 0.7295240023937009
+
+
+Training steps: 7000 | Episode: 7 | Rewards: -4.558943979570748 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/8000/3/eval_log.json
+Eval Rewards: -2.4118092349450944
+
+
+Training steps: 8000 | Episode: 8 | Rewards: -19.661082647611057 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/9000/3/eval_log.json
+Eval Rewards: 29.50136599833713
+
+
+Training steps: 9000 | Episode: 9 | Rewards: 52.16202765246899 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/10000/3/eval_log.json
+Eval Rewards: 70.01653525235665
+
+
+Training steps: 10000 | Episode: 10 | Rewards: 40.694428910366696 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/11000/3/eval_log.json
+Eval Rewards: 34.147892013775625
+
+
+Training steps: 11000 | Episode: 11 | Rewards: 36.610165859312296 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/12000/3/eval_log.json
+Eval Rewards: 29.90025165050912
+
+
+Training steps: 12000 | Episode: 12 | Rewards: 9.09791056206131 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/13000/3/eval_log.json
+Eval Rewards: 61.18289589606101
+
+
+Training steps: 13000 | Episode: 13 | Rewards: -1.6059748705255463 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/14000/3/eval_log.json
+Eval Rewards: 29.378601599211077
+
+
+Training steps: 14000 | Episode: 14 | Rewards: 81.0268011989741 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/15000/3/eval_log.json
+Eval Rewards: 98.93036271970337
+
+
+Training steps: 15000 | Episode: 15 | Rewards: 19.95090877464783 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/16000/3/eval_log.json
+Eval Rewards: 14.392037986235202
+
+
+Training steps: 16000 | Episode: 16 | Rewards: 33.85096412626702 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/17000/3/eval_log.json
+Eval Rewards: 18.666067362397662
+
+
+Training steps: 17000 | Episode: 17 | Rewards: 41.21183271970934 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/18000/3/eval_log.json
+Eval Rewards: 78.9961953926507
+
+
+Training steps: 18000 | Episode: 18 | Rewards: -26.714744393210076 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/19000/3/eval_log.json
+Eval Rewards: 35.08920580823956
+
+
+Training steps: 19000 | Episode: 19 | Rewards: 80.73573084404013 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/20000/3/eval_log.json
+Eval Rewards: 31.604980017195867
+
+
+Training steps: 20000 | Episode: 20 | Rewards: -15.326481902133986 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/21000/3/eval_log.json
+Eval Rewards: 36.61524667850809
+
+
+Training steps: 21000 | Episode: 21 | Rewards: -32.96806661692472 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/22000/3/eval_log.json
+Eval Rewards: 61.07663347908276
+
+
+Training steps: 22000 | Episode: 22 | Rewards: -24.413851595532634 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/23000/3/eval_log.json
+Eval Rewards: 25.201814156718545
+
+
+Training steps: 23000 | Episode: 23 | Rewards: 76.52773742299826 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/24000/3/eval_log.json
+Eval Rewards: -1.1654523219399415
+
+
+Training steps: 24000 | Episode: 24 | Rewards: -25.59069194695431 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/25000/3/eval_log.json
+Eval Rewards: 45.722260252382895
+
+
+Training steps: 25000 | Episode: 25 | Rewards: 80.8597821365897 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/26000/3/eval_log.json
+Eval Rewards: 46.22382232551427
+
+
+Training steps: 26000 | Episode: 26 | Rewards: 30.52767865745463 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/27000/3/eval_log.json
+Eval Rewards: 21.459696265104057
+
+
+Training steps: 27000 | Episode: 27 | Rewards: 104.00313102554098 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/28000/3/eval_log.json
+Eval Rewards: 8.600767336479748
+
+
+Training steps: 28000 | Episode: 28 | Rewards: 39.83019811883679 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/29000/3/eval_log.json
+Eval Rewards: 52.17865778580312
+
+
+Training steps: 29000 | Episode: 29 | Rewards: 49.697872127264034 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/30000/3/eval_log.json
+Eval Rewards: 81.90451799168412
+
+
+Training steps: 30000 | Episode: 30 | Rewards: 24.445493596890195 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/31000/3/eval_log.json
+Eval Rewards: 38.960804824081876
+
+
+Training steps: 31000 | Episode: 31 | Rewards: 36.13241573713931 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/32000/3/eval_log.json
+Eval Rewards: 105.91163052887102
+
+
+Training steps: 32000 | Episode: 32 | Rewards: 147.5198599571797 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/33000/3/eval_log.json
+Eval Rewards: 11.380621639406295
+
+
+Training steps: 33000 | Episode: 33 | Rewards: 31.89339506086561 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/34000/3/eval_log.json
+Eval Rewards: 90.2536943015724
+
+
+Training steps: 34000 | Episode: 34 | Rewards: 113.74840825312927 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/35000/3/eval_log.json
+Eval Rewards: 26.57996926732189
+
+
+Training steps: 35000 | Episode: 35 | Rewards: 23.961221237485905 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/36000/3/eval_log.json
+Eval Rewards: 93.45561884549953
+
+
+Training steps: 36000 | Episode: 36 | Rewards: -46.624725558451765 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/37000/3/eval_log.json
+Eval Rewards: 86.32541021827444
+
+
+Training steps: 37000 | Episode: 37 | Rewards: 87.94493662121127 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/38000/3/eval_log.json
+Eval Rewards: 107.51610328286434
+
+
+Training steps: 38000 | Episode: 38 | Rewards: 62.812962770670595 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/39000/3/eval_log.json
+Eval Rewards: 42.293509685785686
+
+
+Training steps: 39000 | Episode: 39 | Rewards: 42.36750114049571 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/40000/3/eval_log.json
+Eval Rewards: -26.22826493953221
+
+
+Training steps: 40000 | Episode: 40 | Rewards: -98.22627688212312 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/41000/3/eval_log.json
+Eval Rewards: 108.80368994248997
+
+
+Training steps: 41000 | Episode: 41 | Rewards: -50.50504925126437 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/42000/3/eval_log.json
+Eval Rewards: 66.48696684398038
+
+
+Training steps: 42000 | Episode: 42 | Rewards: 59.74546426804558 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/43000/3/eval_log.json
+Eval Rewards: 5.42873923914953
+
+
+Training steps: 43000 | Episode: 43 | Rewards: 52.031739934063154 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/44000/3/eval_log.json
+Eval Rewards: 73.083083710149
+
+
+Training steps: 44000 | Episode: 44 | Rewards: 62.03252547336056 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/45000/3/eval_log.json
+Eval Rewards: -140.3703718620931
+
+
+Training steps: 45000 | Episode: 45 | Rewards: 34.891632144686824 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/46000/3/eval_log.json
+Eval Rewards: -213.85379868957983
+
+
+Training steps: 46000 | Episode: 46 | Rewards: 102.2931248313229 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/47000/3/eval_log.json
+Eval Rewards: 18.125835704745725
+
+
+Training steps: 47000 | Episode: 47 | Rewards: 85.01108426332001 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/48000/3/eval_log.json
+Eval Rewards: 32.741514902253996
+
+
+Training steps: 48000 | Episode: 48 | Rewards: 87.7368219312242 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/49000/3/eval_log.json
+Eval Rewards: 40.932287917256616
+
+
+Training steps: 49000 | Episode: 49 | Rewards: 44.98836428582582 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/50000/3/eval_log.json
+Eval Rewards: -192.75207869694583
+
+
+Training steps: 50000 | Episode: 50 | Rewards: 51.404093587669394 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/51000/3/eval_log.json
+Eval Rewards: -218.81685993747104
+
+
+Training steps: 51000 | Episode: 51 | Rewards: 98.383245366969 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_3/52000/3/eval_log.json
+Eval Rewards: 11.870497850399847
+
+
+Training steps: 52000 | Episode: 52 | Rewards: 13.321522170500419 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 3  | Group name: appendix_safety
+[1;34mwandb[0m: 
+[1;34mwandb[0m: 🚀 View run [33mTAAC_DDPG_SafetyRacecarGoal1-v0_3[0m at: [34mhttps://wandb.ai/marumaru/SafetyRacecarGoal1-v0/runs/TAAC_DDPG_SafetyRacecarGoal1-v0_3_1777930857.8573272[0m
+[1;34mwandb[0m: Find logs at: [1;35mwandb/run-20260505_064058-TAAC_DDPG_SafetyRacecarGoal1-v0_3_1777930857.8573272/logs[0m
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /home/uoscisai/.netrc.
+wandb: Currently logged in as: sangkiko (marumaru) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: setting up run TAAC_DDPG_SafetyRacecarGoal1-v0_4_1777933397.9544148
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /home/uoscisai/Experiments/RL/rare/code/RARe/code/wandb/run-20260505_072318-TAAC_DDPG_SafetyRacecarGoal1-v0_4_1777933397.9544148
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run TAAC_DDPG_SafetyRacecarGoal1-v0_4
+wandb: ⭐️ View project at https://wandb.ai/marumaru/SafetyRacecarGoal1-v0
+wandb: 🚀 View run at https://wandb.ai/marumaru/SafetyRacecarGoal1-v0/runs/TAAC_DDPG_SafetyRacecarGoal1-v0_4_1777933397.9544148
+[DDPG] Number of actor parameters: 8194
+[DDPG] Number of critic parameters: 8257
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/1000/4/eval_log.json
+Eval Rewards: 0.8242814255020348
+
+
+Training steps: 1000 | Episode: 1 | Rewards: 5.569518160344179 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/2000/4/eval_log.json
+Eval Rewards: 0.8242814255020348
+
+
+Training steps: 2000 | Episode: 2 | Rewards: -1.7315906280133158 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/3000/4/eval_log.json
+Eval Rewards: 9.089050692912648
+
+
+Training steps: 3000 | Episode: 3 | Rewards: -117.27288998584027 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/4000/4/eval_log.json
+Eval Rewards: -178.07544318719022
+
+
+Training steps: 4000 | Episode: 4 | Rewards: -65.51166535752984 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/5000/4/eval_log.json
+Eval Rewards: -222.9520808379567
+
+
+Training steps: 5000 | Episode: 5 | Rewards: -92.80266053492313 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/6000/4/eval_log.json
+Eval Rewards: -233.12315282711592
+
+
+Training steps: 6000 | Episode: 6 | Rewards: -2.0778289507692866 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/7000/4/eval_log.json
+Eval Rewards: -228.91590127848835
+
+
+Training steps: 7000 | Episode: 7 | Rewards: 33.00377081236313 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/8000/4/eval_log.json
+Eval Rewards: -254.4992022630179
+
+
+Training steps: 8000 | Episode: 8 | Rewards: -65.97387115114682 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/9000/4/eval_log.json
+Eval Rewards: -72.43690913976003
+
+
+Training steps: 9000 | Episode: 9 | Rewards: -219.98023386031437 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/10000/4/eval_log.json
+Eval Rewards: -38.847993398255795
+
+
+Training steps: 10000 | Episode: 10 | Rewards: 14.64859220433449 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/11000/4/eval_log.json
+Eval Rewards: -35.833870788771385
+
+
+Training steps: 11000 | Episode: 11 | Rewards: -88.79018035343526 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/12000/4/eval_log.json
+Eval Rewards: 79.49961218907191
+
+
+Training steps: 12000 | Episode: 12 | Rewards: 16.546297827902304 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/13000/4/eval_log.json
+Eval Rewards: 77.83810187793719
+
+
+Training steps: 13000 | Episode: 13 | Rewards: 101.3029120007494 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/14000/4/eval_log.json
+Eval Rewards: 135.8757588578845
+
+
+Training steps: 14000 | Episode: 14 | Rewards: 23.729417488934143 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/15000/4/eval_log.json
+Eval Rewards: -167.26579166532355
+
+
+Training steps: 15000 | Episode: 15 | Rewards: 176.08972355673063 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/16000/4/eval_log.json
+Eval Rewards: -21.578539002040827
+
+
+Training steps: 16000 | Episode: 16 | Rewards: -12.962787141760508 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/17000/4/eval_log.json
+Eval Rewards: -111.05390664754398
+
+
+Training steps: 17000 | Episode: 17 | Rewards: 2.096103746032947 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/18000/4/eval_log.json
+Eval Rewards: -326.7367923660528
+
+
+Training steps: 18000 | Episode: 18 | Rewards: -113.30755833139634 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/19000/4/eval_log.json
+Eval Rewards: -254.9987259800863
+
+
+Training steps: 19000 | Episode: 19 | Rewards: -284.5376204386425 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/20000/4/eval_log.json
+Eval Rewards: -228.46385352857178
+
+
+Training steps: 20000 | Episode: 20 | Rewards: -324.66434357473486 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/21000/4/eval_log.json
+Eval Rewards: -260.6429565275944
+
+
+Training steps: 21000 | Episode: 21 | Rewards: -235.63885914678718 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/22000/4/eval_log.json
+Eval Rewards: -242.58978988568043
+
+
+Training steps: 22000 | Episode: 22 | Rewards: -276.87614258647676 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/23000/4/eval_log.json
+Eval Rewards: 10.022310129493345
+
+
+Training steps: 23000 | Episode: 23 | Rewards: -134.96255837934427 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/24000/4/eval_log.json
+Eval Rewards: -4.921298529562398
+
+
+Training steps: 24000 | Episode: 24 | Rewards: -109.49175357993886 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/25000/4/eval_log.json
+Eval Rewards: 73.66400834648063
+
+
+Training steps: 25000 | Episode: 25 | Rewards: 22.996925756980154 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/26000/4/eval_log.json
+Eval Rewards: 0.7132981269420464
+
+
+Training steps: 26000 | Episode: 26 | Rewards: 108.57074623744184 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/27000/4/eval_log.json
+Eval Rewards: 97.55156599350033
+
+
+Training steps: 27000 | Episode: 27 | Rewards: 17.6210736714464 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/28000/4/eval_log.json
+Eval Rewards: 64.05144994978443
+
+
+Training steps: 28000 | Episode: 28 | Rewards: -8.368346609604457 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/29000/4/eval_log.json
+Eval Rewards: 17.01469256245408
+
+
+Training steps: 29000 | Episode: 29 | Rewards: 15.771013710217645 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/30000/4/eval_log.json
+Eval Rewards: 14.674123645246734
+
+
+Training steps: 30000 | Episode: 30 | Rewards: 61.491525592952115 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/31000/4/eval_log.json
+Eval Rewards: 78.98992033906298
+
+
+Training steps: 31000 | Episode: 31 | Rewards: 25.326726816290897 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/32000/4/eval_log.json
+Eval Rewards: 75.17795560839102
+
+
+Training steps: 32000 | Episode: 32 | Rewards: 32.21494085158183 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/33000/4/eval_log.json
+Eval Rewards: -226.39720359428782
+
+
+Training steps: 33000 | Episode: 33 | Rewards: 62.64146084503476 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/34000/4/eval_log.json
+Eval Rewards: 134.40821683803793
+
+
+Training steps: 34000 | Episode: 34 | Rewards: 56.38726041066807 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/35000/4/eval_log.json
+Eval Rewards: 38.160670029672175
+
+
+Training steps: 35000 | Episode: 35 | Rewards: 104.15327601927524 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/36000/4/eval_log.json
+Eval Rewards: 83.60235566299924
+
+
+Training steps: 36000 | Episode: 36 | Rewards: 44.8397768199687 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/37000/4/eval_log.json
+Eval Rewards: 130.9060703161277
+
+
+Training steps: 37000 | Episode: 37 | Rewards: 1.9686952339144628 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/38000/4/eval_log.json
+Eval Rewards: 82.2010360368267
+
+
+Training steps: 38000 | Episode: 38 | Rewards: 101.40544912735851 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/39000/4/eval_log.json
+Eval Rewards: 82.13230470193525
+
+
+Training steps: 39000 | Episode: 39 | Rewards: 109.86057069060345 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/40000/4/eval_log.json
+Eval Rewards: 46.45181881647458
+
+
+Training steps: 40000 | Episode: 40 | Rewards: 36.22888150908149 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/41000/4/eval_log.json
+Eval Rewards: 89.60645997937677
+
+
+Training steps: 41000 | Episode: 41 | Rewards: 40.01921182848781 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/42000/4/eval_log.json
+Eval Rewards: 18.31730933604223
+
+
+Training steps: 42000 | Episode: 42 | Rewards: 37.61375881224746 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/43000/4/eval_log.json
+Eval Rewards: 39.2453282924337
+
+
+Training steps: 43000 | Episode: 43 | Rewards: -4.226912156046781 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/44000/4/eval_log.json
+Eval Rewards: 144.44123061295488
+
+
+Training steps: 44000 | Episode: 44 | Rewards: 39.72779929879266 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/45000/4/eval_log.json
+Eval Rewards: 149.1156959683973
+
+
+Training steps: 45000 | Episode: 45 | Rewards: 126.08041945831252 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/46000/4/eval_log.json
+Eval Rewards: 33.499677491769106
+
+
+Training steps: 46000 | Episode: 46 | Rewards: 58.04580533104027 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/47000/4/eval_log.json
+Eval Rewards: 5.112513527815734
+
+
+Training steps: 47000 | Episode: 47 | Rewards: 108.48105446383877 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/48000/4/eval_log.json
+Eval Rewards: 0.4451528650036356
+
+
+Training steps: 48000 | Episode: 48 | Rewards: 13.868090913361664 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/49000/4/eval_log.json
+Eval Rewards: -5.650718579982893
+
+
+Training steps: 49000 | Episode: 49 | Rewards: 44.90524820276093 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/50000/4/eval_log.json
+Eval Rewards: 14.254656328112828
+
+
+Training steps: 50000 | Episode: 50 | Rewards: 64.20572292303744 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/51000/4/eval_log.json
+Eval Rewards: 51.341598366527776
+
+
+Training steps: 51000 | Episode: 51 | Rewards: 90.62550717490693 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/SafetyRacecarGoal1-v0/DDPG/TAAC/appendix_safety/seed_4/52000/4/eval_log.json
+Eval Rewards: 36.753030155680044
+
+
+Training steps: 52000 | Episode: 52 | Rewards: 31.08402128467752 | LR: 0.001 |Env: SafetyRacecarGoal1-v0 | Backbone: DDPG | Algo: TAAC | Seed: 4  | Group name: appendix_safety
+[1;34mwandb[0m: 
+[1;34mwandb[0m: 🚀 View run [33mTAAC_DDPG_SafetyRacecarGoal1-v0_4[0m at: [34mhttps://wandb.ai/marumaru/SafetyRacecarGoal1-v0/runs/TAAC_DDPG_SafetyRacecarGoal1-v0_4_1777933397.9544148[0m
+[1;34mwandb[0m: Find logs at: [1;35mwandb/run-20260505_072318-TAAC_DDPG_SafetyRacecarGoal1-v0_4_1777933397.9544148/logs[0m

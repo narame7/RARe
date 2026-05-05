@@ -1,0 +1,7 @@
+[01:05:38] start HalfCheetah-v5 algo=TempoRL
+[01:05:38] start HalfCheetah-v5 algo=null
+[01:05:38] start HalfCheetah-v5 algo=UTE
+[08:46:59] done  HalfCheetah-v5 algo=null
+[08:46:59] start HalfCheetah-v5 algo=RARe
+[09:51:37] done  HalfCheetah-v5 algo=TempoRL
+[09:51:37] start Hopper-v5 algo=null

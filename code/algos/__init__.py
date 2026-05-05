@@ -1,6 +1,7 @@
 
 from .maxminq import MAXMINQ
 from .ddpg import DDPG
+from .cvar_ddqn import CVAR_DDQN
 
 from .ute import UTE
 from .temporl import TempoRL
@@ -9,7 +10,8 @@ from .taac import TAAC
 
 BASE_REGISTRY = {
     "MAXMINQ": MAXMINQ,
-    "DDPG": DDPG
+    "DDPG": DDPG,
+    "CVAR_DDQN": CVAR_DDQN,
 }
 
 ALGO_REGISTRY = {

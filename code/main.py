@@ -143,8 +143,9 @@ def main(args):
                 env.count_decision()
             
             for _ in range(skip):
-                next_state, reward, terminated, truncated, _ = env.step(action)
-                
+                step_action = action.cpu().numpy() if isinstance(action, torch.Tensor) else action
+                next_state, reward, terminated, truncated, _ = env.step(step_action)
+
                 if isinstance(reward, np.float32):
                     reward = reward.item()
 
@@ -364,7 +365,8 @@ def eval(
                 eval_env.count_decision()
                 
             for _ in range(skip):
-                next_state, reward, terminated, truncated, _ = eval_env.step(action)
+                step_action = action.cpu().numpy() if isinstance(action, torch.Tensor) else action
+                next_state, reward, terminated, truncated, _ = eval_env.step(step_action)
                 done = terminated or truncated
                 epi_eval_log["total_reward"].append(reward)
                 

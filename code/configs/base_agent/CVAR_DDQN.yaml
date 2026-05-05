@@ -1,0 +1,7 @@
+defaults:
+    - _self_
+    - algo: null
+
+name: CVAR_DDQN
+n_target: 5
+cvar_alpha: 0.25

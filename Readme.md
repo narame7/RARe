@@ -1,25 +1,232 @@
+# RARe: Risk-Aware Action Repetition via Expected Skip Evaluation
 
-## Question
+Reference implementation for the NeurIPS 2026 submission. RARe replaces the
+`max`-based skip-value bootstrap of open-loop action-repetition methods with an
+expectation under an evaluation policy `pi_e`, and adds a new diagnostic
+metric (Risk-aware Optimal Decision Ratio, RODR).
 
-0. on-policy와 off-policy의 재정의: 정책은 같은데 거기에 대해 \max, expectation을 취하면 target이 달라 off-policy가 되는 것인가? 아님 이 두 가지는 같은 정책의 행동 확률을 공유하므로 on-policy인가. 
+This README describes how to reproduce every table and figure in the paper and
+appendix.
 
-1. In hazardous domains such as CliffWalking, frequent decision points increase the34 likelihood of catastrophic failure. Notably, this vulnerability persists not only under stochastic training conditions but also during evaluation, particularly when the learned greedy action is sub-optimal.
+---
 
-이렇게 표현해도 괜찮을까?
+## 1. Layout
 
-2. Background의 수식 1, 2번에서 상태전이확률을 결정론적으로 표현하는 것 같은데 맞을까? 그럼 MDP의 상태전이확률 함술를 확률 분포가 아닌 카르테시안 곱으로 표현해야 할까. 
+```
+RARe/
+├── code/
+│   ├── main.py                       Hydra entry point (one (env, algo, seed) run)
+│   ├── configs/
+│   │   ├── config.yaml               Top-level defaults (warmup, total steps, ...)
+│   │   ├── envs/{grid,classic,mujoco,robotics,safe,cnr}.yaml
+│   │   └── base_agent/
+│   │       ├── DDPG.yaml, MAXMINQ.yaml, CVAR_DDQN.yaml
+│   │       └── algo/{TempoRL,UTE,RARe,TAAC}.yaml
+│   ├── algos/                        DDQN/DDPG backbones + skip wrappers
+│   ├── utils/                        env builders, replay buffers, transforms
+│   └── scripts/                      Reproduction scripts (per-experiment)
+│       ├── grid/, classic/, mujoco/, robotics/, safe/, estimation/
+│       └── appendix/                 Ablation + sweep orchestrators (this work)
+└── scripts_prep_submission.sh        Build an anonymized supplementary tarball
+```
 
-3. Background에서 수식 2번에 Reward 함수에 expectation을 넣는 게 맞을까. 
+## 2. Environments (TWO venvs required)
 
-4. Overestimation bias 그림 2개 버전으로 넣을까요 4개 버전으로 넣을까요.
+`safety-gymnasium 1.0.0` is incompatible with `gymnasium >= 1.0` and with
+Python 3.12, so the SafetyRacecar appendix experiments must run in a separate
+Python 3.10 environment. All other experiments (grid, classic, MuJoCo, robotics,
+estimation) run in a single Python 3.12 environment.
 
-5. 수렴성 증명 내용을 넣어야 할까. 
+### 2a. Main venv (Python 3.12)
 
-6. Overestimation 실험에서 (\max, base agent)의 편향을 각각 나눠서 분석하는 법: 지금은 그냥 합쳐서 보여줌. 
+```bash
+python3 -m venv venv_rare
+source venv_rare/bin/activate
+pip install --upgrade pip
+pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+pip install "gymnasium[mujoco]" mujoco hydra-core wandb \
+            imageio imageio-ffmpeg jaxtyping omegaconf "numpy<2"
+pip install gymnasium-robotics   # only needed for PointMaze
+```
 
+### 2b. SafetyRacecar venv (Python 3.10)
 
+```bash
+python3.10 -m venv --without-pip venv_safe
+curl -sS https://bootstrap.pypa.io/get-pip.py | venv_safe/bin/python
+venv_safe/bin/pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+venv_safe/bin/pip install "gymnasium==0.28.1" "mujoco==2.3.3" \
+            hydra-core wandb imageio imageio-ffmpeg jaxtyping omegaconf \
+            "numpy<2" xmltodict pygame==2.1.0
+venv_safe/bin/pip install safety-gymnasium
+```
 
-## ablation:
-1. 샘플링 수가 줄어들 때마다 성능이 낮아지는가?
+### 2c. wandb
 
-2. \max operator와 action policy 각각으로부터 bias가 발생하는가? 후자는 확인 완료, 전자는 내 생각엔 RARe와 TempoRL의 skip value function을 학습하기 위한 TD-Target을 가우시안 랜덤 노이즈로 만들어 실험하기. 
+All scripts use `use_wandb=true` by default with a `group_name`. Set your
+entity once via `wandb login`. The aggregator (`scripts/appendix/aggregate.py`)
+reads the entity from the `WANDB_ENTITY` environment variable.
+
+## 3. Reproducing the main paper
+
+Each experiment script is invoked from `code/scripts/<domain>/`, where it
+internally `cd ../../`s back to `code/` before launching `main.py`. We list the
+exact invocation per table/figure.
+
+### 3a. Table 1 — Normalized AUC on grid-world environments
+
+Backbone: MAXMINQ. Seeds: 0..19. 12K env steps per seed.
+
+```bash
+cd code/scripts/grid
+# Loop ALGO over {null, TempoRL, UTE, RARe} (DDQN baseline = ALGO=null).
+for ALGO in null TempoRL UTE RARe; do
+  bash cliff.sh   $ALGO true grid_cliff
+  bash bridge.sh  $ALGO true grid_bridge
+  bash zigzag.sh  $ALGO true grid_zigzag
+  bash rzigzag.sh $ALGO true grid_rzigzag
+done
+```
+
+### 3b. Table 2 — Normalized AUC on continuous environments
+
+Backbone: DDPG. Seeds: 0..19.
+
+```bash
+cd code/scripts/classic
+for ALGO in null TAAC TempoRL UTE RARe; do bash pendulum.sh    $ALGO true cont_pendulum;    done
+for ALGO in null TAAC TempoRL UTE RARe; do bash mountaincar.sh $ALGO true cont_mountaincar; done
+cd ../robotics
+for ALGO in null TAAC TempoRL UTE RARe; do bash pointmaze_medium.sh $ALGO true cont_pointmaze; done
+```
+
+### 3c. Table 3 — Skip-target ablation (Max-Q vs Expected-Q, 1 vs 2 targets)
+
+Run `cliff.sh / bridge.sh / zigzag.sh / rzigzag.sh` with `ALGO=TempoRL` (Max-Q,
+1 target) and `ALGO=RARe` (Expected-Q, 1 target). Re-run with the twin variant
+by toggling the relevant config field in `algos/temporl.py` and `algos/rare.py`
+(double target network).
+
+### 3d. Bias figure (Section 5, `figures/DNR.pdf`)
+
+Discrete-noisy-reward bias diagnostic, 40K steps, 20 seeds:
+
+```bash
+cd code/scripts/estimation
+for ALGO in TempoRL UTE RARe; do bash dnr.sh $ALGO true bias_dnr; done
+# Continuous variant (CNR) — optional figure variant for camera-ready
+for ALGO in TempoRL UTE RARe; do bash cnr.sh $ALGO true bias_cnr; done
+```
+
+### 3e. RODR figure (Section 6, `figures/optimal_decision_ratio.pdf`)
+
+RODR is logged at every evaluation by `main.py` (see the `epi_eval_log["skip"]`
+and `epi_eval_log["action"]` traces saved to `logging/...`). The grid-table
+runs in 3a already write everything needed; the figure is generated by
+post-processing the eval logs against an oracle dictionary computed from the
+env definitions in `code/utils/grid_worlds/envs/`.
+
+## 4. Reproducing the appendix
+
+All appendix experiments are orchestrated from `code/scripts/appendix/`, which
+manages parallelism, wandb groups, and per-job log files.
+
+### 4a. CVaR-DDQN baseline (Table tab:cvar_compare)
+
+```bash
+cd code/scripts/appendix
+bash run_grid_cvar.sh 6        # 4 envs x 3 alpha x 20 seeds, 6-way parallel
+```
+
+### 4b. MuJoCo locomotion (Table tab:mujoco_locomotion)
+
+```bash
+bash run_mujoco.sh 3           # 3 envs x 4 algos x 5 seeds, 3-way parallel
+```
+
+### 4c. SafetyRacecar (Table tab:safety_racecar) — uses `venv_safe`
+
+```bash
+bash run_safety.sh 2           # 2 envs x 5 algos x 5 seeds, 2-way parallel
+# Hyperparameter sweep over RARe pi_e schedule (max_alpha)
+bash run_safety_rare_sweep.sh 3  # 3 alpha x 2 envs x 5 seeds
+```
+
+### 4d. pi_e ablation (Table tab:pi_e_choice)
+
+```bash
+bash run_pi_e_ablation.sh 3    # 4 envs x 3 pi_e variants x 20 seeds
+```
+
+The three variants differ only in the `(max_alpha, min_alpha)` pair of the
+RARe schedule:
+- `eps_matched`: `(0.10, 0.01)` — paper default, matches behavior epsilon decay
+- `greedy`: `(0.0, 0.0)` — collapses to Max-Q (TempoRL-equivalent)
+- `uniform`: `(1.0, 1.0)` — expectation under a uniform random policy
+
+### 4e. MC sample sweep (Table tab:mc_samples)
+
+```bash
+bash run_mc_samples.sh 3       # MountainCar + PointMaze x N in {1,2,4,8,16} x 20 seeds
+```
+
+### 4f. Compute & memory (Table tab:compute)
+
+```bash
+python scripts/appendix/measure_compute.py
+```
+
+Runs DDQN/TempoRL/UTE/RARe each on Cliff for 12K steps from a clean GPU and
+reports wall-clock + peak GPU memory.
+
+## 5. Aggregating wandb runs into LaTeX rows
+
+`scripts/appendix/aggregate.py` pulls finished runs from wandb, computes
+normalized AUC (using random/expert references measured by
+`measure_refs.py`), then reports IQM with 95% bootstrap CI and a one-line
+LaTeX table row.
+
+```bash
+export WANDB_ENTITY=<your-entity>     # required, no default
+python scripts/appendix/aggregate.py grid_cvar
+python scripts/appendix/aggregate.py mujoco
+python scripts/appendix/aggregate.py safety
+python scripts/appendix/aggregate.py pi_e
+python scripts/appendix/aggregate.py all
+```
+
+`measure_refs.py` re-measures the random / BFS-optimal anchors used in the
+normalization on demand:
+
+```bash
+python scripts/appendix/measure_refs.py --n_random 500
+```
+
+## 6. Submission-time anonymization
+
+```bash
+bash scripts_prep_submission.sh /tmp/RARe_supplementary.tar.gz
+```
+
+This builds an anonymized tarball that excludes `.git`, `wandb/`, `outputs/`,
+`logging/`, all `*.log` files, and any virtual-env directories, then scans the
+archive for residual identifier strings (`narame7`, `sangkiko`, etc.) as a
+final sanity check.
+
+## 7. Notes & known issues
+
+- `gymnasium >= 1.0` removed `gymnasium.wrappers.{autoreset, compatibility,
+  env_checker, normalize, time_limit}`. `safety-gymnasium 1.0.0` still imports
+  these submodules. The `venv_safe` install above pins `gymnasium 0.28.1` which
+  retains them; if you want to share a single venv, you can patch the four
+  modules with thin re-exports (see commented snippets in
+  `scripts/appendix/run_safety.sh`).
+- The TempoRL/RARe scripts under `scripts/mujoco/` previously broadcast
+  `ensemble_size` to every `ALGO != TAAC`, which fails for RARe and TempoRL
+  because their algo configs do not declare that key. The fix is included in
+  this version: only UTE receives `ensemble_size`.
+- `main.py` now converts torch action tensors to numpy at every `env.step`
+  boundary; without this fix `np.sum(np.square(action))` inside MuJoCo step
+  functions crashes under recent NumPy/torch combinations.
+- Hydra writes to `outputs/` and per-run JSON eval logs live in `logging/`.
+  Both grow large; safe to delete after experiments finish.

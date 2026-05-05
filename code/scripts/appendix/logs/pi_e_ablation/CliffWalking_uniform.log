@@ -1,0 +1,1873 @@
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /home/uoscisai/.netrc.
+wandb: Currently logged in as: sangkiko (marumaru) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: setting up run RARe_MAXMINQ_CliffWalking_0_1777944868.8762608
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /home/uoscisai/Experiments/RL/rare/code/RARe/code/wandb/run-20260505_103429-RARe_MAXMINQ_CliffWalking_0_1777944868.8762608
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run RARe_MAXMINQ_CliffWalking_0
+wandb: ⭐️ View project at https://wandb.ai/marumaru/CliffWalking
+wandb: 🚀 View run at https://wandb.ai/marumaru/CliffWalking/runs/RARe_MAXMINQ_CliffWalking_0_1777944868.8762608
+[MAXMINQ] Number of Q networks: 1
+[MAXMINQ] Number of parameters: 10628
+[RARe] Number of parameters: 21642
+[RARe] Expected-Q ensemble size: 1
+[RARe] Expected-Q ensemble reduction: min
+Training steps: 7 | Episode: 1 | Rewards: -106.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 24 | Episode: 2 | Rewards: -116.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 32 | Episode: 3 | Rewards: -107.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 46 | Episode: 4 | Rewards: -113.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/100/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 132 | Episode: 5 | Rewards: -185.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 142 | Episode: 6 | Rewards: -109.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 144 | Episode: 7 | Rewards: -101.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 145 | Episode: 8 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 146 | Episode: 9 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 150 | Episode: 10 | Rewards: -103.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/200/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 250 | Episode: 11 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 260 | Episode: 12 | Rewards: -109.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/300/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 311 | Episode: 13 | Rewards: -150.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 376 | Episode: 14 | Rewards: -164.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 377 | Episode: 15 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/400/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 430 | Episode: 16 | Rewards: -152.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 447 | Episode: 17 | Rewards: -116.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 476 | Episode: 18 | Rewards: -128.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/500/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 561 | Episode: 19 | Rewards: -184.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 582 | Episode: 20 | Rewards: -120.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 583 | Episode: 21 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 589 | Episode: 22 | Rewards: -105.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 595 | Episode: 23 | Rewards: -105.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 596 | Episode: 24 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/600/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 614 | Episode: 25 | Rewards: -117.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/700/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 714 | Episode: 26 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 733 | Episode: 27 | Rewards: -118.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 734 | Episode: 28 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 782 | Episode: 29 | Rewards: -147.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 783 | Episode: 30 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/800/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 844 | Episode: 31 | Rewards: -160.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 845 | Episode: 32 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 859 | Episode: 33 | Rewards: -113.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 860 | Episode: 34 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/900/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 960 | Episode: 35 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 971 | Episode: 36 | Rewards: -110.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 978 | Episode: 37 | Rewards: -106.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 995 | Episode: 38 | Rewards: -116.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 996 | Episode: 39 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/1000/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 1039 | Episode: 40 | Rewards: -142.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/1100/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 1123 | Episode: 41 | Rewards: -183.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 1124 | Episode: 42 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 1130 | Episode: 43 | Rewards: -105.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 1154 | Episode: 44 | Rewards: -123.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 1171 | Episode: 45 | Rewards: -116.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 1192 | Episode: 46 | Rewards: -120.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/1200/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 1292 | Episode: 47 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 1293 | Episode: 48 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 1299 | Episode: 49 | Rewards: -105.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/1300/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 1327 | Episode: 50 | Rewards: -127.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/1400/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 1427 | Episode: 51 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 1482 | Episode: 52 | Rewards: -154.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/1500/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 1582 | Episode: 53 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/1600/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 1640 | Episode: 54 | Rewards: -157.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 1655 | Episode: 55 | Rewards: -114.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 1662 | Episode: 56 | Rewards: -106.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/1700/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 1726 | Episode: 57 | Rewards: -163.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/1800/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 1826 | Episode: 58 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 1867 | Episode: 59 | Rewards: -140.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/1900/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 1903 | Episode: 60 | Rewards: -135.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 1926 | Episode: 61 | Rewards: -122.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 1963 | Episode: 62 | Rewards: -136.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 1977 | Episode: 63 | Rewards: -113.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/2000/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 2005 | Episode: 64 | Rewards: -127.0 | LR: 0.000999999463558197 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2006 | Episode: 65 | Rewards: -100.0 | LR: 0.0009999991953372955 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2007 | Episode: 66 | Rewards: -100.0 | LR: 0.000999998927116394 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2008 | Episode: 67 | Rewards: -100.0 | LR: 0.0009999986052513122 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2062 | Episode: 68 | Rewards: -153.0 | LR: 0.0009999146521091462 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2082 | Episode: 69 | Rewards: -119.0 | LR: 0.0009998506546020508 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/2100/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 2132 | Episode: 70 | Rewards: -149.0 | LR: 0.000999613118171692 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/2200/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 2232 | Episode: 71 | Rewards: -100.0 | LR: 0.0009988052904605865 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2233 | Episode: 72 | Rewards: -100.0 | LR: 0.000998794937133789 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/2300/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 2318 | Episode: 73 | Rewards: -184.0 | LR: 0.000997756278514862 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2319 | Episode: 74 | Rewards: -100.0 | LR: 0.0009977421164512634 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2320 | Episode: 75 | Rewards: -100.0 | LR: 0.0009977279543876647 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2325 | Episode: 76 | Rewards: -104.0 | LR: 0.000997656500339508 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2347 | Episode: 77 | Rewards: -121.0 | LR: 0.0009973287343978882 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/2400/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 2447 | Episode: 78 | Rewards: -100.0 | LR: 0.000995570170879364 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2474 | Episode: 79 | Rewards: -126.0 | LR: 0.0009950198888778686 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2476 | Episode: 80 | Rewards: -101.0 | LR: 0.0009949778854846953 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/2500/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 2576 | Episode: 81 | Rewards: -100.0 | LR: 0.000992652463912964 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/2600/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 2630 | Episode: 82 | Rewards: -153.0 | LR: 0.000991214907169342 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2631 | Episode: 83 | Rewards: -100.0 | LR: 0.0009911871194839476 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2632 | Episode: 84 | Rewards: -100.0 | LR: 0.000991159224510193 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2633 | Episode: 85 | Rewards: -100.0 | LR: 0.000991131329536438 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2639 | Episode: 86 | Rewards: -105.0 | LR: 0.0009909629940986634 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2657 | Episode: 87 | Rewards: -117.0 | LR: 0.000990448546409607 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2666 | Episode: 88 | Rewards: -108.0 | LR: 0.0009901860117912291 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/2700/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 2766 | Episode: 89 | Rewards: -100.0 | LR: 0.000987032914161682 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/2800/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 2828 | Episode: 90 | Rewards: -161.0 | LR: 0.000984861183166504 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2844 | Episode: 91 | Rewards: -115.0 | LR: 0.000984273886680603 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/2900/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 2915 | Episode: 92 | Rewards: -170.0 | LR: 0.00098153578042984 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2932 | Episode: 93 | Rewards: -116.0 | LR: 0.0009808482229709625 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 2979 | Episode: 94 | Rewards: -146.0 | LR: 0.0009788835048675536 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/3000/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 3038 | Episode: 95 | Rewards: -158.0 | LR: 0.0009762848734855652 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/3100/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 3138 | Episode: 96 | Rewards: -100.0 | LR: 0.0009715464830398559 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3139 | Episode: 97 | Rewards: -100.0 | LR: 0.0009714970231056214 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/3200/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 3239 | Episode: 98 | Rewards: -100.0 | LR: 0.0009663383841514588 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3240 | Episode: 99 | Rewards: -100.0 | LR: 0.0009662847399711609 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3251 | Episode: 100 | Rewards: -110.0 | LR: 0.0009656916499137879 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3261 | Episode: 101 | Rewards: -109.0 | LR: 0.0009651482343673707 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/3300/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 3361 | Episode: 102 | Rewards: -100.0 | LR: 0.0009594890952110291 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3367 | Episode: 103 | Rewards: -105.0 | LR: 0.0009591366529464721 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3368 | Episode: 104 | Rewards: -100.0 | LR: 0.0009590777516365051 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/3400/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 3400 | Episode: 105 | Rewards: -131.0 | LR: 0.0009571722030639649 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3423 | Episode: 106 | Rewards: -122.0 | LR: 0.000955777132511139 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/3500/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 3509 | Episode: 107 | Rewards: -185.0 | LR: 0.0009503736615180969 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3554 | Episode: 108 | Rewards: -144.0 | LR: 0.0009474296152591705 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/3600/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 3654 | Episode: 109 | Rewards: -100.0 | LR: 0.0009406036615371705 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3676 | Episode: 110 | Rewards: -121.0 | LR: 0.0009390500187873841 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3677 | Episode: 111 | Rewards: -100.0 | LR: 0.0009389789938926697 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/3700/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 3714 | Episode: 112 | Rewards: -136.0 | LR: 0.0009363226413726807 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3715 | Episode: 113 | Rewards: -100.0 | LR: 0.0009362501680850983 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3719 | Episode: 114 | Rewards: -103.0 | LR: 0.0009359596848487854 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3720 | Episode: 115 | Rewards: -100.0 | LR: 0.0009358869969844819 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/3800/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 3820 | Episode: 116 | Rewards: -100.0 | LR: 0.0009284250378608703 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3821 | Episode: 117 | Rewards: -100.0 | LR: 0.0009283485412597657 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3870 | Episode: 118 | Rewards: -148.0 | LR: 0.0009245535373687744 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3876 | Episode: 119 | Rewards: -105.0 | LR: 0.0009240827560424805 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3884 | Episode: 120 | Rewards: -107.0 | LR: 0.0009234529733657838 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3885 | Episode: 121 | Rewards: -100.0 | LR: 0.0009233740091323853 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/3900/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 3923 | Episode: 122 | Rewards: -137.0 | LR: 0.0009203489065170288 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3924 | Episode: 123 | Rewards: -100.0 | LR: 0.000920268601179123 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3926 | Episode: 124 | Rewards: -101.0 | LR: 0.0009201078295707702 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 3956 | Episode: 125 | Rewards: -129.0 | LR: 0.0009176789283752442 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/4000/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 4015 | Episode: 126 | Rewards: -158.0 | LR: 0.0009128071784973144 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4021 | Episode: 127 | Rewards: -105.0 | LR: 0.0009123047471046448 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4022 | Episode: 128 | Rewards: -100.0 | LR: 0.000912220847606659 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4068 | Episode: 129 | Rewards: -145.0 | LR: 0.0009083244562149048 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/4100/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 4129 | Episode: 130 | Rewards: -160.0 | LR: 0.000903042221069336 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4130 | Episode: 131 | Rewards: -100.0 | LR: 0.0009029545664787292 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4165 | Episode: 132 | Rewards: -134.0 | LR: 0.0008998639106750488 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4166 | Episode: 133 | Rewards: -100.0 | LR: 0.000899774968624115 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4167 | Episode: 134 | Rewards: -100.0 | LR: 0.0008996860265731812 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/4200/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 4267 | Episode: 135 | Rewards: -100.0 | LR: 0.0008906169950962067 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4270 | Episode: 136 | Rewards: -102.0 | LR: 0.0008903396546840668 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4271 | Episode: 137 | Rewards: -100.0 | LR: 0.000890247118473053 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/4300/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 4331 | Episode: 138 | Rewards: -159.0 | LR: 0.0008846358299255371 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4335 | Episode: 139 | Rewards: -103.0 | LR: 0.0008842574238777161 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4357 | Episode: 140 | Rewards: -121.0 | LR: 0.0008821671783924103 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4390 | Episode: 141 | Rewards: -132.0 | LR: 0.0008790020108222961 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/4400/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 4405 | Episode: 142 | Rewards: -114.0 | LR: 0.0008775515794754028 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4406 | Episode: 143 | Rewards: -100.0 | LR: 0.0008774545907974244 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4436 | Episode: 144 | Rewards: -129.0 | LR: 0.0008745310366153718 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/4500/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 4536 | Episode: 145 | Rewards: -100.0 | LR: 0.0008645790219306947 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4565 | Episode: 146 | Rewards: -128.0 | LR: 0.0008616344392299652 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4571 | Episode: 147 | Rewards: -105.0 | LR: 0.0008610219836235047 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/4600/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 4671 | Episode: 148 | Rewards: -100.0 | LR: 0.0008506532073020935 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4688 | Episode: 149 | Rewards: -116.0 | LR: 0.0008488607406616211 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/4700/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 4734 | Episode: 150 | Rewards: -145.0 | LR: 0.0008439679086208343 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4739 | Episode: 151 | Rewards: -104.0 | LR: 0.0008434323787689209 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4740 | Episode: 152 | Rewards: -100.0 | LR: 0.0008433251976966859 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/4800/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 4830 | Episode: 153 | Rewards: -189.0 | LR: 0.0008335602402687073 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4838 | Episode: 154 | Rewards: -107.0 | LR: 0.0008326811194419861 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4846 | Episode: 155 | Rewards: -107.0 | LR: 0.0008318002820014953 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4847 | Episode: 156 | Rewards: -100.0 | LR: 0.0008316900968551636 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4856 | Episode: 157 | Rewards: -108.0 | LR: 0.000830696713924408 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 4857 | Episode: 158 | Rewards: -100.0 | LR: 0.0008305862069129945 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/4900/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 4937 | Episode: 159 | Rewards: -179.0 | LR: 0.0008216564893722535 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/5000/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 5036 | Episode: 160 | Rewards: -198.0 | LR: 0.0008103691101074219 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 5049 | Episode: 161 | Rewards: -112.0 | LR: 0.0008088680386543274 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 5062 | Episode: 162 | Rewards: -112.0 | LR: 0.0008073625683784485 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/5100/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 5124 | Episode: 163 | Rewards: -161.0 | LR: 0.0008001241445541382 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 5140 | Episode: 164 | Rewards: -115.0 | LR: 0.0007982405900955201 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 5174 | Episode: 165 | Rewards: -34.0 | LR: 0.000794217437505722 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/5200/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 5200 | Episode: 166 | Rewards: -125.0 | LR: 0.0007911220073699951 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 5252 | Episode: 167 | Rewards: -151.0 | LR: 0.0007848832428455353 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 5273 | Episode: 168 | Rewards: -120.0 | LR: 0.0007823458194732666 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 5274 | Episode: 169 | Rewards: -100.0 | LR: 0.0007822247982025147 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/5300/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 5374 | Episode: 170 | Rewards: -100.0 | LR: 0.0007700028836727143 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/5400/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 5473 | Episode: 171 | Rewards: -198.0 | LR: 0.0007576893448829652 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 5474 | Episode: 172 | Rewards: -100.0 | LR: 0.0007575639247894288 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/5500/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 5500 | Episode: 173 | Rewards: -125.0 | LR: 0.0007542957067489624 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 5501 | Episode: 174 | Rewards: -100.0 | LR: 0.0007541697502136231 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 5503 | Episode: 175 | Rewards: -101.0 | LR: 0.0007539177298545838 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 5511 | Episode: 176 | Rewards: -107.0 | LR: 0.0007529088973999024 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 5528 | Episode: 177 | Rewards: -116.0 | LR: 0.0007507608771324158 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 5596 | Episode: 178 | Rewards: -167.0 | LR: 0.0007421122014522552 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/5600/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 5696 | Episode: 179 | Rewards: -100.0 | LR: 0.0007292353987693787 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 5697 | Episode: 180 | Rewards: -100.0 | LR: 0.0007291056871414185 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/5700/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 5719 | Episode: 181 | Rewards: -121.0 | LR: 0.0007262482225894928 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 5751 | Episode: 182 | Rewards: -131.0 | LR: 0.0007220769584178925 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/5800/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 5832 | Episode: 183 | Rewards: -81.0 | LR: 0.000711441570520401 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 5845 | Episode: 184 | Rewards: -112.0 | LR: 0.0007097246885299683 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 5846 | Episode: 185 | Rewards: -100.0 | LR: 0.0007095925092697144 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/5900/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 5946 | Episode: 186 | Rewards: -100.0 | LR: 0.0006962976574897766 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/6000/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 6046 | Episode: 187 | Rewards: -100.0 | LR: 0.000682858556509018 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 6047 | Episode: 188 | Rewards: -100.0 | LR: 0.0006827234268188477 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/6100/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 6114 | Episode: 189 | Rewards: -67.0 | LR: 0.0006736441493034363 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 6173 | Episode: 190 | Rewards: -158.0 | LR: 0.0006656034767627716 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/6200/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 6218 | Episode: 191 | Rewards: -144.0 | LR: 0.0006594439446926117 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 6283 | Episode: 192 | Rewards: -164.0 | LR: 0.0006505084872245789 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/6300/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 6383 | Episode: 193 | Rewards: -100.0 | LR: 0.000636681056022644 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/6400/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 6426 | Episode: 194 | Rewards: -142.0 | LR: 0.000630708259344101 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 6463 | Episode: 195 | Rewards: -136.0 | LR: 0.0006255569696426392 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 6467 | Episode: 196 | Rewards: -103.0 | LR: 0.0006249994456768036 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/6500/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 6524 | Episode: 197 | Rewards: -156.0 | LR: 0.0006170424044132233 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 6548 | Episode: 198 | Rewards: -123.0 | LR: 0.000613685405254364 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 6549 | Episode: 199 | Rewards: -100.0 | LR: 0.0006135455012321472 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 6550 | Episode: 200 | Rewards: -100.0 | LR: 0.0006134054899215698 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 6555 | Episode: 201 | Rewards: -104.0 | LR: 0.0006127056479454041 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/6600/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 6655 | Episode: 202 | Rewards: -100.0 | LR: 0.0005986778020858765 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/6700/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 6755 | Episode: 203 | Rewards: -100.0 | LR: 0.0005846018373966217 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/6800/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 6855 | Episode: 204 | Rewards: -100.0 | LR: 0.0005704917550086975 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 6888 | Episode: 205 | Rewards: -132.0 | LR: 0.0005658303439617157 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/6900/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 6988 | Episode: 206 | Rewards: -100.0 | LR: 0.0005516964435577392 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/7000/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 7023 | Episode: 207 | Rewards: -35.0 | LR: 0.000546748411655426 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 7045 | Episode: 208 | Rewards: -121.0 | LR: 0.0005436385244131088 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 7048 | Episode: 209 | Rewards: -102.0 | LR: 0.0005432143598794937 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 7092 | Episode: 210 | Rewards: -143.0 | LR: 0.0005369956582784652 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/7100/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 7157 | Episode: 211 | Rewards: -164.0 | LR: 0.0005278136521577835 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 7195 | Episode: 212 | Rewards: -38.0 | LR: 0.0005224497437477112 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/7200/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 7295 | Episode: 213 | Rewards: -100.0 | LR: 0.0005083550035953521 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 7299 | Episode: 214 | Rewards: -103.0 | LR: 0.000507791954278946 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/7300/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 7300 | Episode: 215 | Rewards: -100.0 | LR: 0.0005076512724161149 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/7400/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 7400 | Episode: 216 | Rewards: -100.0 | LR: 0.0004936000108718872 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 7467 | Episode: 217 | Rewards: -166.0 | LR: 0.0004842159807682037 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/7500/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 7567 | Episode: 218 | Rewards: -100.0 | LR: 0.0004702654898166656 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/7600/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 7627 | Episode: 219 | Rewards: -159.0 | LR: 0.0004619320809841156 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/7700/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 7719 | Episode: 220 | Rewards: -92.0 | LR: 0.00044921591579914094 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 7794 | Episode: 221 | Rewards: -75.0 | LR: 0.00043891132473945614 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/7800/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 7845 | Episode: 222 | Rewards: -150.0 | LR: 0.0004319390296936035 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 7850 | Episode: 223 | Rewards: -104.0 | LR: 0.0004312571048736572 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 7885 | Episode: 224 | Rewards: -134.0 | LR: 0.00042649173140525817 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/7900/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 7940 | Episode: 225 | Rewards: -154.0 | LR: 0.00041903374195098874 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/8000/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 8000 | Episode: 226 | Rewards: -159.0 | LR: 0.00041094226837158203 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 8005 | Episode: 227 | Rewards: -104.0 | LR: 0.00041027026772499085 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 8057 | Episode: 228 | Rewards: -151.0 | LR: 0.0004033012181520462 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 8069 | Episode: 229 | Rewards: -111.0 | LR: 0.0004016985446214676 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/8100/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 8144 | Episode: 230 | Rewards: -174.0 | LR: 0.0003917300343513489 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/8200/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 8244 | Episode: 231 | Rewards: -100.0 | LR: 0.00037857637405395506 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/8300/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 8344 | Episode: 232 | Rewards: -100.0 | LR: 0.00036559190750122067 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/8400/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 8444 | Episode: 233 | Rewards: -100.0 | LR: 0.0003527894020080566 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/8500/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 8520 | Episode: 234 | Rewards: -175.0 | LR: 0.00034318907856941224 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 8523 | Episode: 235 | Rewards: -102.0 | LR: 0.0003428124964237213 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 8529 | Episode: 236 | Rewards: -105.0 | LR: 0.0003420598953962326 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/8600/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 8629 | Episode: 237 | Rewards: -100.0 | LR: 0.00032962723970413207 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/8700/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 8729 | Episode: 238 | Rewards: -100.0 | LR: 0.0003174119770526886 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/8800/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 8804 | Episode: 239 | Rewards: -75.0 | LR: 0.00030840058624744416 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/8900/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 8903 | Episode: 240 | Rewards: -198.0 | LR: 0.00029671184122562406 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/9000/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 9003 | Episode: 241 | Rewards: -100.0 | LR: 0.000285153666138649 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/9100/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 9103 | Episode: 242 | Rewards: -100.0 | LR: 0.0002738567650318146 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/9200/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 9203 | Episode: 243 | Rewards: -100.0 | LR: 0.00026283248364925385 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/9300/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 9303 | Episode: 244 | Rewards: -100.0 | LR: 0.0002520915776491165 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/9400/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 9403 | Episode: 245 | Rewards: -100.0 | LR: 0.00024164477586746213 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/9500/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 9503 | Episode: 246 | Rewards: -100.0 | LR: 0.0002315021902322769 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/9600/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 9603 | Episode: 247 | Rewards: -100.0 | LR: 0.00022167393267154693 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/9700/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 9703 | Episode: 248 | Rewards: -100.0 | LR: 0.00021216968595981598 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/9800/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 9803 | Episode: 249 | Rewards: -100.0 | LR: 0.0002029988378286362 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 9847 | Episode: 250 | Rewards: -143.0 | LR: 0.0001990716278553009 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/9900/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 9947 | Episode: 251 | Rewards: -100.0 | LR: 0.00019039669334888458 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 9979 | Episode: 252 | Rewards: -131.0 | LR: 0.00018769525289535522 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/10000/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 10079 | Episode: 253 | Rewards: -100.0 | LR: 0.00017949050962924959 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/10100/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 10108 | Episode: 254 | Rewards: -128.0 | LR: 0.00017717916965484618 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/10200/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 10204 | Episode: 255 | Rewards: -96.0 | LR: 0.00016974969208240507 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 10289 | Episode: 256 | Rewards: -184.0 | LR: 0.0001634600192308426 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/10300/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 10389 | Episode: 257 | Rewards: -100.0 | LR: 0.00015641345381736755 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/10400/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 10489 | Episode: 258 | Rewards: -100.0 | LR: 0.0001497554063796997 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/10500/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 10589 | Episode: 259 | Rewards: -100.0 | LR: 0.0001434923678636551 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/10600/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 10689 | Episode: 260 | Rewards: -100.0 | LR: 0.00013763048052787782 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/10700/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 10741 | Episode: 261 | Rewards: -52.0 | LR: 0.00013474273383617402 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/10800/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 10841 | Episode: 262 | Rewards: -100.0 | LR: 0.00012950156331062318 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/10900/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 10911 | Episode: 263 | Rewards: -70.0 | LR: 0.00012607941329479219 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/11000/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 11011 | Episode: 264 | Rewards: -100.0 | LR: 0.00012154656052589416 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/11100/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 11111 | Episode: 265 | Rewards: -100.0 | LR: 0.00011743655800819398 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/11200/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 11211 | Episode: 266 | Rewards: -100.0 | LR: 0.00011375342905521393 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/11300/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 11311 | Episode: 267 | Rewards: -100.0 | LR: 0.0001105008214712143 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+Training steps: 11361 | Episode: 268 | Rewards: -50.0 | LR: 0.00010903700590133668 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/11400/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 11461 | Episode: 269 | Rewards: -100.0 | LR: 0.00010643606781959534 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/11500/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 11561 | Episode: 270 | Rewards: -100.0 | LR: 0.00010427289307117462 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/11600/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 11661 | Episode: 271 | Rewards: -100.0 | LR: 0.0001025496006011963 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/11700/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 11761 | Episode: 272 | Rewards: -100.0 | LR: 0.00010126785337924958 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/11800/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 11861 | Episode: 273 | Rewards: -100.0 | LR: 0.00010042899250984193 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/11900/0/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 11961 | Episode: 274 | Rewards: -100.0 | LR: 0.0001000337690114975 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/12000/0/eval_log.json
+Saved evaluation video at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_0/12000/0/eval_video.mp4...!
+Eval Rewards: -100.0
+
+
+Training steps: 12061 | Episode: 275 | Rewards: -100.0 | LR: 0.0001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 0  | Group name: appendix_pi_e_uniform
+[1;34mwandb[0m: 
+[1;34mwandb[0m: 🚀 View run [33mRARe_MAXMINQ_CliffWalking_0[0m at: [34mhttps://wandb.ai/marumaru/CliffWalking/runs/RARe_MAXMINQ_CliffWalking_0_1777944868.8762608[0m
+[1;34mwandb[0m: Find logs at: [1;35mwandb/run-20260505_103429-RARe_MAXMINQ_CliffWalking_0_1777944868.8762608/logs[0m
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /home/uoscisai/.netrc.
+wandb: Currently logged in as: sangkiko (marumaru) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: setting up run RARe_MAXMINQ_CliffWalking_1_1777945879.5213835
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /home/uoscisai/Experiments/RL/rare/code/RARe/code/wandb/run-20260505_105119-RARe_MAXMINQ_CliffWalking_1_1777945879.5213835
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run RARe_MAXMINQ_CliffWalking_1
+wandb: ⭐️ View project at https://wandb.ai/marumaru/CliffWalking
+wandb: 🚀 View run at https://wandb.ai/marumaru/CliffWalking/runs/RARe_MAXMINQ_CliffWalking_1_1777945879.5213835
+[MAXMINQ] Number of Q networks: 1
+[MAXMINQ] Number of parameters: 10628
+[RARe] Number of parameters: 21642
+[RARe] Expected-Q ensemble size: 1
+[RARe] Expected-Q ensemble reduction: min
+Training steps: 23 | Episode: 1 | Rewards: -122.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 24 | Episode: 2 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 45 | Episode: 3 | Rewards: -120.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 52 | Episode: 4 | Rewards: -106.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/100/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 152 | Episode: 5 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 153 | Episode: 6 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/200/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 253 | Episode: 7 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 254 | Episode: 8 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 255 | Episode: 9 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 269 | Episode: 10 | Rewards: -113.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 270 | Episode: 11 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 271 | Episode: 12 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 272 | Episode: 13 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 280 | Episode: 14 | Rewards: -107.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 281 | Episode: 15 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 284 | Episode: 16 | Rewards: -102.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 288 | Episode: 17 | Rewards: -103.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 294 | Episode: 18 | Rewards: -105.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 297 | Episode: 19 | Rewards: -102.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/300/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 313 | Episode: 20 | Rewards: -115.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 330 | Episode: 21 | Rewards: -116.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 362 | Episode: 22 | Rewards: -131.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/400/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 462 | Episode: 23 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 463 | Episode: 24 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/500/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 563 | Episode: 25 | Rewards: -199.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 585 | Episode: 26 | Rewards: -121.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/600/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 642 | Episode: 27 | Rewards: -156.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 672 | Episode: 28 | Rewards: -129.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 679 | Episode: 29 | Rewards: -106.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/700/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 709 | Episode: 30 | Rewards: -129.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 730 | Episode: 31 | Rewards: -120.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 731 | Episode: 32 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 732 | Episode: 33 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 733 | Episode: 34 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 750 | Episode: 35 | Rewards: -116.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 751 | Episode: 36 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/800/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 832 | Episode: 37 | Rewards: -180.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/900/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 932 | Episode: 38 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 933 | Episode: 39 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 977 | Episode: 40 | Rewards: -143.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/1000/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 1017 | Episode: 41 | Rewards: -139.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1018 | Episode: 42 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1024 | Episode: 43 | Rewards: -105.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1030 | Episode: 44 | Rewards: -105.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1041 | Episode: 45 | Rewards: -110.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1075 | Episode: 46 | Rewards: -133.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1083 | Episode: 47 | Rewards: -107.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/1100/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 1102 | Episode: 48 | Rewards: -118.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1103 | Episode: 49 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1109 | Episode: 50 | Rewards: -105.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1126 | Episode: 51 | Rewards: -116.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1131 | Episode: 52 | Rewards: -104.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1134 | Episode: 53 | Rewards: -102.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1135 | Episode: 54 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1136 | Episode: 55 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/1200/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 1224 | Episode: 56 | Rewards: -88.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1290 | Episode: 57 | Rewards: -165.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/1300/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 1306 | Episode: 58 | Rewards: -115.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1351 | Episode: 59 | Rewards: -144.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1389 | Episode: 60 | Rewards: -38.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/1400/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 1489 | Episode: 61 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/1500/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 1518 | Episode: 62 | Rewards: -128.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1538 | Episode: 63 | Rewards: -119.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/1600/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 1638 | Episode: 64 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1646 | Episode: 65 | Rewards: -107.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1647 | Episode: 66 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1654 | Episode: 67 | Rewards: -106.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1655 | Episode: 68 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1681 | Episode: 69 | Rewards: -125.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1682 | Episode: 70 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1691 | Episode: 71 | Rewards: -108.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1693 | Episode: 72 | Rewards: -101.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1694 | Episode: 73 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1695 | Episode: 74 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/1700/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 1703 | Episode: 75 | Rewards: -107.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1704 | Episode: 76 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1796 | Episode: 77 | Rewards: -191.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1797 | Episode: 78 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/1800/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 1802 | Episode: 79 | Rewards: -104.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1830 | Episode: 80 | Rewards: -127.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1831 | Episode: 81 | Rewards: -100.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/1900/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 1903 | Episode: 82 | Rewards: -72.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1910 | Episode: 83 | Rewards: -106.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1915 | Episode: 84 | Rewards: -104.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1926 | Episode: 85 | Rewards: -110.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1937 | Episode: 86 | Rewards: -110.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 1942 | Episode: 87 | Rewards: -104.0 | LR: 0.001 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/2000/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 2042 | Episode: 88 | Rewards: -100.0 | LR: 0.0009999608397483826 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2061 | Episode: 89 | Rewards: -118.0 | LR: 0.0009999173879623412 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2062 | Episode: 90 | Rewards: -100.0 | LR: 0.0009999146521091462 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2063 | Episode: 91 | Rewards: -100.0 | LR: 0.0009999118626117707 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/2100/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 2140 | Episode: 92 | Rewards: -77.0 | LR: 0.0009995648384094238 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2149 | Episode: 93 | Rewards: -108.0 | LR: 0.0009995071172714232 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2154 | Episode: 94 | Rewards: -104.0 | LR: 0.0009994734287261963 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2174 | Episode: 95 | Rewards: -119.0 | LR: 0.0009993278384208678 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2175 | Episode: 96 | Rewards: -100.0 | LR: 0.000999320113658905 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/2200/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 2228 | Episode: 97 | Rewards: -152.0 | LR: 0.0009988461136817932 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2285 | Episode: 98 | Rewards: -156.0 | LR: 0.0009981974482536316 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2286 | Episode: 99 | Rewards: -100.0 | LR: 0.0009981847882270813 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/2300/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 2362 | Episode: 100 | Rewards: -175.0 | LR: 0.00099709312915802 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2365 | Episode: 101 | Rewards: -102.0 | LR: 0.0009970447421073913 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2366 | Episode: 102 | Rewards: -100.0 | LR: 0.0009970285415649414 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2367 | Episode: 103 | Rewards: -100.0 | LR: 0.0009970123410224915 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2368 | Episode: 104 | Rewards: -100.0 | LR: 0.000996996033191681 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2399 | Episode: 105 | Rewards: -130.0 | LR: 0.0009964693009853363 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/2400/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 2412 | Episode: 106 | Rewards: -112.0 | LR: 0.0009962357878684997 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2413 | Episode: 107 | Rewards: -100.0 | LR: 0.0009962175488471984 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2430 | Episode: 108 | Rewards: -116.0 | LR: 0.0009959002435207366 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2471 | Episode: 109 | Rewards: -140.0 | LR: 0.0009950826525688171 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2477 | Episode: 110 | Rewards: -105.0 | LR: 0.0009949568033218383 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2478 | Episode: 111 | Rewards: -100.0 | LR: 0.000994935667514801 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2479 | Episode: 112 | Rewards: -100.0 | LR: 0.0009949145317077637 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/2500/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 2571 | Episode: 113 | Rewards: -191.0 | LR: 0.000992779117822647 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/2600/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 2636 | Episode: 114 | Rewards: -164.0 | LR: 0.0009910473227500915 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2644 | Episode: 115 | Rewards: -107.0 | LR: 0.0009908214807510375 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2696 | Episode: 116 | Rewards: -151.0 | LR: 0.0009892855405807496 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2697 | Episode: 117 | Rewards: -100.0 | LR: 0.0009892548561096191 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/2700/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 2715 | Episode: 118 | Rewards: -117.0 | LR: 0.000988695079088211 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2774 | Episode: 119 | Rewards: -158.0 | LR: 0.000986762011051178 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/2800/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 2802 | Episode: 120 | Rewards: -127.0 | LR: 0.0009857920169830323 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2803 | Episode: 121 | Rewards: -100.0 | LR: 0.000985756719112396 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2807 | Episode: 122 | Rewards: -103.0 | LR: 0.0009856152594089507 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2809 | Episode: 123 | Rewards: -101.0 | LR: 0.0009855442881584167 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2812 | Episode: 124 | Rewards: -102.0 | LR: 0.0009854374289512634 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2817 | Episode: 125 | Rewards: -104.0 | LR: 0.00098525852560997 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2818 | Episode: 126 | Rewards: -100.0 | LR: 0.0009852226376533507 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2895 | Episode: 127 | Rewards: -176.0 | LR: 0.0009823288559913635 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/2900/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 2909 | Episode: 128 | Rewards: -113.0 | LR: 0.0009817754626274108 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2910 | Episode: 129 | Rewards: -100.0 | LR: 0.0009817356050014496 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2911 | Episode: 130 | Rewards: -100.0 | LR: 0.0009816957473754882 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2962 | Episode: 131 | Rewards: -150.0 | LR: 0.0009796049654483795 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2971 | Episode: 132 | Rewards: -108.0 | LR: 0.0009792245745658874 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2973 | Episode: 133 | Rewards: -101.0 | LR: 0.0009791395485401154 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 2999 | Episode: 134 | Rewards: -125.0 | LR: 0.000978019082546234 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/3000/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 3025 | Episode: 135 | Rewards: -125.0 | LR: 0.0009768700778484344 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3026 | Episode: 136 | Rewards: -100.0 | LR: 0.000976825338602066 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3027 | Episode: 137 | Rewards: -100.0 | LR: 0.0009767805457115172 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3039 | Episode: 138 | Rewards: -111.0 | LR: 0.0009762395977973938 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3054 | Episode: 139 | Rewards: -114.0 | LR: 0.0009755548834800721 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3055 | Episode: 140 | Rewards: -100.0 | LR: 0.0009755089104175568 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3056 | Episode: 141 | Rewards: -100.0 | LR: 0.0009754629373550415 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3057 | Episode: 142 | Rewards: -100.0 | LR: 0.0009754168033599854 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3063 | Episode: 143 | Rewards: -105.0 | LR: 0.0009751395702362061 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3064 | Episode: 144 | Rewards: -100.0 | LR: 0.0009750932216644287 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3068 | Episode: 145 | Rewards: -103.0 | LR: 0.0009749073445796967 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3092 | Episode: 146 | Rewards: -123.0 | LR: 0.0009737780809402466 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/3100/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 3121 | Episode: 147 | Rewards: -128.0 | LR: 0.0009723815083503723 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3151 | Episode: 148 | Rewards: -129.0 | LR: 0.0009708998560905457 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3152 | Episode: 149 | Rewards: -100.0 | LR: 0.0009708497524261475 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3153 | Episode: 150 | Rewards: -100.0 | LR: 0.0009707997024059296 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/3200/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 3221 | Episode: 151 | Rewards: -167.0 | LR: 0.0009672974348068238 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3229 | Episode: 152 | Rewards: -107.0 | LR: 0.0009668728411197663 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3232 | Episode: 153 | Rewards: -102.0 | LR: 0.0009667129278182983 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3233 | Episode: 154 | Rewards: -100.0 | LR: 0.000966659551858902 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3234 | Episode: 155 | Rewards: -100.0 | LR: 0.0009666061758995056 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3296 | Episode: 156 | Rewards: -62.0 | LR: 0.0009632138252258301 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3297 | Episode: 157 | Rewards: -100.0 | LR: 0.0009631578207015991 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/3300/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 3322 | Episode: 158 | Rewards: -124.0 | LR: 0.000961744511127472 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/3400/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 3408 | Episode: 159 | Rewards: -185.0 | LR: 0.0009566893517971039 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3426 | Episode: 160 | Rewards: -117.0 | LR: 0.0009555935621261597 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3434 | Episode: 161 | Rewards: -107.0 | LR: 0.0009551023960113526 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3451 | Episode: 162 | Rewards: -116.0 | LR: 0.0009540502190589905 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3454 | Episode: 163 | Rewards: -102.0 | LR: 0.0009538633227348328 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3455 | Episode: 164 | Rewards: -100.0 | LR: 0.0009538009345531463 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3461 | Episode: 165 | Rewards: -105.0 | LR: 0.0009534258544445038 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3471 | Episode: 166 | Rewards: -109.0 | LR: 0.0009527975201606751 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/3500/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 3571 | Episode: 167 | Rewards: -100.0 | LR: 0.0009462967038154602 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/3600/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 3671 | Episode: 168 | Rewards: -100.0 | LR: 0.0009394047677516937 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/3700/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 3771 | Episode: 169 | Rewards: -100.0 | LR: 0.0009321285247802734 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3776 | Episode: 170 | Rewards: -104.0 | LR: 0.0009317547321319581 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3782 | Episode: 171 | Rewards: -105.0 | LR: 0.0009313049793243408 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3783 | Episode: 172 | Rewards: -100.0 | LR: 0.0009312298774719239 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/3800/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 3837 | Episode: 173 | Rewards: -153.0 | LR: 0.0009271191775798797 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/3900/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 3924 | Episode: 174 | Rewards: -186.0 | LR: 0.000920268601179123 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3932 | Episode: 175 | Rewards: -107.0 | LR: 0.0009196246564388275 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3938 | Episode: 176 | Rewards: -105.0 | LR: 0.0009191401958465577 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3941 | Episode: 177 | Rewards: -102.0 | LR: 0.0009188975095748902 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3954 | Episode: 178 | Rewards: -112.0 | LR: 0.000917841899394989 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3963 | Episode: 179 | Rewards: -108.0 | LR: 0.0009171075105667114 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 3995 | Episode: 180 | Rewards: -131.0 | LR: 0.0009144726693630219 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/4000/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 4000 | Episode: 181 | Rewards: -104.0 | LR: 0.0009140576243400574 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4006 | Episode: 182 | Rewards: -105.0 | LR: 0.0009135584115982056 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4044 | Episode: 183 | Rewards: -137.0 | LR: 0.0009103667438030243 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4046 | Episode: 184 | Rewards: -101.0 | LR: 0.0009101973354816437 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/4100/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 4115 | Episode: 185 | Rewards: -168.0 | LR: 0.0009042660593986512 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4178 | Episode: 186 | Rewards: -63.0 | LR: 0.0008987051427364349 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/4200/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 4251 | Episode: 187 | Rewards: -172.0 | LR: 0.0008920908689498901 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/4300/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 4340 | Episode: 188 | Rewards: -188.0 | LR: 0.0008837837994098664 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4352 | Episode: 189 | Rewards: -111.0 | LR: 0.0008826435923576355 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4383 | Episode: 190 | Rewards: -130.0 | LR: 0.0008796763718128205 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4398 | Episode: 191 | Rewards: -114.0 | LR: 0.0008782293200492859 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/4400/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 4421 | Episode: 192 | Rewards: -122.0 | LR: 0.0008759964346885681 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4422 | Episode: 193 | Rewards: -100.0 | LR: 0.0008758990168571473 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4447 | Episode: 194 | Rewards: -124.0 | LR: 0.0008734518229961396 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4448 | Episode: 195 | Rewards: -100.0 | LR: 0.0008733534932136536 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4496 | Episode: 196 | Rewards: -48.0 | LR: 0.0008685976147651673 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4497 | Episode: 197 | Rewards: -100.0 | LR: 0.000868497782945633 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/4500/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 4519 | Episode: 198 | Rewards: -121.0 | LR: 0.0008662930607795716 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4537 | Episode: 199 | Rewards: -117.0 | LR: 0.0008644779562950134 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4566 | Episode: 200 | Rewards: -128.0 | LR: 0.000861532461643219 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4588 | Episode: 201 | Rewards: -121.0 | LR: 0.0008592806935310364 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/4600/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 4653 | Episode: 202 | Rewards: -65.0 | LR: 0.0008525418043136597 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4660 | Episode: 203 | Rewards: -106.0 | LR: 0.0008518084883689881 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4678 | Episode: 204 | Rewards: -117.0 | LR: 0.0008499161899089814 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/4700/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 4706 | Episode: 205 | Rewards: -127.0 | LR: 0.0008469535827636719 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4714 | Episode: 206 | Rewards: -107.0 | LR: 0.0008461028397083283 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/4800/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 4814 | Episode: 207 | Rewards: -100.0 | LR: 0.0008353130102157593 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4851 | Episode: 208 | Rewards: -136.0 | LR: 0.0008312488198280335 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4859 | Episode: 209 | Rewards: -107.0 | LR: 0.0008303650856018067 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/4900/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 4923 | Episode: 210 | Rewards: -163.0 | LR: 0.0008232318043708801 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4924 | Episode: 211 | Rewards: -100.0 | LR: 0.0008231193661689759 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4925 | Episode: 212 | Rewards: -100.0 | LR: 0.0008230070352554322 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 4977 | Episode: 213 | Rewards: -151.0 | LR: 0.000817126989364624 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/5000/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 5077 | Episode: 214 | Rewards: -100.0 | LR: 0.000805620151758194 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5095 | Episode: 215 | Rewards: -117.0 | LR: 0.0008035218060016633 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/5100/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 5106 | Episode: 216 | Rewards: -110.0 | LR: 0.000802235472202301 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5130 | Episode: 217 | Rewards: -123.0 | LR: 0.0007994185626506806 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/5200/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 5230 | Episode: 218 | Rewards: -100.0 | LR: 0.0007875304222106934 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5231 | Episode: 219 | Rewards: -100.0 | LR: 0.0007874103665351867 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5297 | Episode: 220 | Rewards: -165.0 | LR: 0.0007794335842132568 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/5300/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 5324 | Episode: 221 | Rewards: -126.0 | LR: 0.0007761417627334594 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5325 | Episode: 222 | Rewards: -100.0 | LR: 0.0007760194540023804 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/5400/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 5412 | Episode: 223 | Rewards: -87.0 | LR: 0.0007653009712696076 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5457 | Episode: 224 | Rewards: -144.0 | LR: 0.0007596933305263519 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5472 | Episode: 225 | Rewards: -114.0 | LR: 0.0007578147113323212 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/5500/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 5500 | Episode: 226 | Rewards: -127.0 | LR: 0.0007542957067489624 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5527 | Episode: 227 | Rewards: -126.0 | LR: 0.0007508874237537385 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5528 | Episode: 228 | Rewards: -100.0 | LR: 0.0007507608771324158 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5529 | Episode: 229 | Rewards: -100.0 | LR: 0.0007506343841552735 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5557 | Episode: 230 | Rewards: -28.0 | LR: 0.0007470834612846375 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5558 | Episode: 231 | Rewards: -100.0 | LR: 0.0007469563782215118 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/5600/1/eval_log.json
+Eval Rewards: -19.0
+
+
+Training steps: 5632 | Episode: 232 | Rewards: -173.0 | LR: 0.0007374977290630341 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5673 | Episode: 233 | Rewards: -140.0 | LR: 0.0007322131335735321 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5681 | Episode: 234 | Rewards: -107.0 | LR: 0.0007311784982681275 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/5700/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 5746 | Episode: 235 | Rewards: -65.0 | LR: 0.0007227298617362976 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/5800/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 5805 | Episode: 236 | Rewards: -59.0 | LR: 0.000714998608827591 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5806 | Episode: 237 | Rewards: -100.0 | LR: 0.0007148671269416809 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5818 | Episode: 238 | Rewards: -111.0 | LR: 0.0007132874131202698 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5827 | Episode: 239 | Rewards: -108.0 | LR: 0.0007121011257171632 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5893 | Episode: 240 | Rewards: -66.0 | LR: 0.0007033628106117249 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5894 | Episode: 241 | Rewards: -100.0 | LR: 0.0007032298803329468 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/5900/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 5926 | Episode: 242 | Rewards: -131.0 | LR: 0.000698968654870987 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5943 | Episode: 243 | Rewards: -116.0 | LR: 0.0006966987013816834 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5949 | Episode: 244 | Rewards: -105.0 | LR: 0.0006958965599536896 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5960 | Episode: 245 | Rewards: -110.0 | LR: 0.0006944246172904968 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5976 | Episode: 246 | Rewards: -115.0 | LR: 0.0006922805130481721 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5977 | Episode: 247 | Rewards: -100.0 | LR: 0.0006921463489532471 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5978 | Episode: 248 | Rewards: -100.0 | LR: 0.0006920122385025025 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 5979 | Episode: 249 | Rewards: -100.0 | LR: 0.0006918781280517578 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/6000/1/eval_log.json
+Eval Rewards: -100.0
+
+
+Training steps: 6005 | Episode: 250 | Rewards: -125.0 | LR: 0.0006883851945400239 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 6006 | Episode: 251 | Rewards: -100.0 | LR: 0.0006882507085800171 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 6078 | Episode: 252 | Rewards: -171.0 | LR: 0.0006785296320915222 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 6096 | Episode: 253 | Rewards: -117.0 | LR: 0.0006760889291763306 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 6097 | Episode: 254 | Rewards: -100.0 | LR: 0.0006759532094001771 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/6100/1/eval_log.json
+Eval Rewards: -21.0
+
+
+Training steps: 6127 | Episode: 255 | Rewards: -129.0 | LR: 0.0006718760371208191 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 6169 | Episode: 256 | Rewards: -141.0 | LR: 0.0006661498963832855 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 6187 | Episode: 257 | Rewards: -117.0 | LR: 0.0006636896133422852 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 6194 | Episode: 258 | Rewards: -106.0 | LR: 0.000662731796503067 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/6200/1/eval_log.json
+Eval Rewards: -22.0
+
+
+Training steps: 6250 | Episode: 259 | Rewards: -56.0 | LR: 0.0006550503790378571 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 6251 | Episode: 260 | Rewards: -100.0 | LR: 0.000654912942647934 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 6253 | Episode: 261 | Rewards: -101.0 | LR: 0.0006546379625797272 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 6292 | Episode: 262 | Rewards: -138.0 | LR: 0.0006492678582668305 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/6300/1/eval_log.json
+Eval Rewards: -22.0
+
+
+Training steps: 6329 | Episode: 263 | Rewards: -37.0 | LR: 0.0006441593766212464 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 6349 | Episode: 264 | Rewards: -20.0 | LR: 0.000641392731666565 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 6396 | Episode: 265 | Rewards: -47.0 | LR: 0.0006348770022392273 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/6400/1/eval_log.json
+Eval Rewards: -23.0
+
+
+Training steps: 6423 | Episode: 266 | Rewards: -126.0 | LR: 0.0006311254501342774 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 6435 | Episode: 267 | Rewards: -111.0 | LR: 0.0006294562041759492 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 6483 | Episode: 268 | Rewards: -147.0 | LR: 0.0006227681696414948 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+
+
+Starting Evaluation...
+Saved evaluation log at ./logging/CliffWalking/MAXMINQ/RARe/appendix_pi_e_uniform/seed_1/6500/1/eval_log.json
+Eval Rewards: -21.0
+
+
+Training steps: 6515 | Episode: 269 | Rewards: -131.0 | LR: 0.0006183002531528473 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 6558 | Episode: 270 | Rewards: -142.0 | LR: 0.0006122856676578522 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform
+Training steps: 6580 | Episode: 271 | Rewards: -121.0 | LR: 0.0006092039704322815 |Env: CliffWalking | Backbone: MAXMINQ | Algo: RARe | Seed: 1  | Group name: appendix_pi_e_uniform

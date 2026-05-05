@@ -1,0 +1,11 @@
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /home/uoscisai/.netrc.
+wandb: Currently logged in as: sangkiko (marumaru) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: setting up run TAAC_DDPG_SafetyRacecarButton1-v0_0_1777946391.018275
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /home/uoscisai/Experiments/RL/rare/code/RARe/code/wandb/run-20260505_105951-TAAC_DDPG_SafetyRacecarButton1-v0_0_1777946391.018275
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run TAAC_DDPG_SafetyRacecarButton1-v0_0
+wandb: ⭐️ View project at https://wandb.ai/marumaru/SafetyRacecarButton1-v0
+wandb: 🚀 View run at https://wandb.ai/marumaru/SafetyRacecarButton1-v0/runs/TAAC_DDPG_SafetyRacecarButton1-v0_0_1777946391.018275
